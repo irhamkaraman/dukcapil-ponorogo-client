@@ -144,5 +144,7 @@
                 </a>
             </div>
         </div>
+        {{-- Page scripts pushed with @push('scripts'), e.g. the Chat Demo message handler --}}
+        @stack('scripts')
     </body>
 </html>
