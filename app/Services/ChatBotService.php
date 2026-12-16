@@ -180,7 +180,25 @@ class ChatBotService
     {
         $startTime = microtime(true);
         $originalMessage = $message;
-        
+
+        // Optional enhanced engine (normalization + Sastrawi stemming + token scoring).
+        // Enable with NlpConfig key "nlp_engine" = "enhanced"; the original engine stays the default.
+        if ($this->getNlpConfig('nlp_engine', 'original') === 'enhanced') {
+            $result = (new \App\Services\Nlp\EnhancedIntentMatcher())->detect($message);
+            $threshold = (float) $this->getNlpConfig('nlp_enhanced_threshold', 0.5);
+            $accepted = $result['intent'] !== 'unknown' && $result['confidence'] > $threshold;
+
+            return [
+                'intent' => $accepted ? $result['intent'] : 'unknown',
+                'confidence' => $accepted ? $result['confidence'] : 0,
+                'matched_pattern' => $accepted ? $result['matched_pattern'] : null,
+                'training_data' => $accepted ? $result['training_data'] : null,
+                'processing_time_ms' => round((microtime(true) - $startTime) * 1000, 2),
+                'all_matches' => [],
+                'engine' => 'enhanced',
+            ];
+        }
+
         // Preprocess message
         $message = $this->preprocessMessage($message);
         

@@ -1,0 +1,1378 @@
+variant,text,gold,predicted,best_intent_raw,confidence
+baseline,halo,greeting,unknown,unknown,0
+baseline,"hai min",greeting,unknown,greeting,0.08
+baseline,"selamat pagi kak",greeting,greeting,greeting,1
+baseline,"Selamat siang admin dukcapil",greeting,greeting,greeting,1
+baseline,"sore min",greeting,greeting,greeting,0.35
+baseline,"assalamualaikum wr wb",greeting,greeting,greeting,1
+baseline,"selamat malam",greeting,greeting,greeting,1
+baseline,"terima kasih banyak ya",thanks,thanks,thanks,0.96666666666667
+baseline,"makasih min infonya",thanks,unknown,thanks,0.066666666666667
+baseline,"oke thx kak",thanks,unknown,thanks,0.066666666666667
+baseline,"terimakasih atas bantuannya",thanks,unknown,bantuan,0.16
+baseline,"sampai jumpa",goodbye,goodbye,goodbye,1
+baseline,"oke bye",goodbye,unknown,goodbye,0.08
+baseline,"dadah min sampai ketemu lagi",goodbye,unknown,goodbye,0.23
+baseline,"siapa kamu",bot_identity,bot_identity,bot_identity,1
+baseline,"ini bot atau orang beneran?",bot_identity,unknown,bot_identity,0.08
+baseline,"kamu siapa sih",bot_identity,bot_identity,bot_identity,0.38
+baseline,"saya butuh bantuan",bantuan,bantuan,bantuan,1
+baseline,"tolong bantu saya min",bantuan,unknown,bantuan,0.16
+baseline,"bisa bantu saya ga?",bantuan,unknown,bantuan,0.08
+baseline,"cara buat ktp",ktp_info,ktp_info,ktp_info,1
+baseline,"syarat bikin ktp apa aja",ktp_info,unknown,ktp_info,0.23333333333333
+baseline,"Kak mau tanya syarat bikin KTP baru apa saja ya?",ktp_info,unknown,info_umum,0.28
+baseline,"gimana cara bikin ktp",ktp_info,ktp_info,ktp_info,0.33333333333333
+baseline,"prosedur pembuatan ktp bagaimana?",ktp_info,unknown,ktp_info,0.23333333333333
+baseline,"mau buat e-ktp harus bawa apa",ktp_info,unknown,ktp_info,0.26666666666667
+baseline,"ktp saya hilang gimana",ktp_hilang,unknown,ktp_info,0.16666666666667
+baseline,"ktp hilang ngurusnya gimana",ktp_hilang,ktp_hilang,ktp_hilang,0.98
+baseline,"Selamat pagi min ktp anak saya hilang kemarin di pasar cara ngurusnya gimana ya?",ktp_hilang,unknown,unknown,0
+baseline,"kehilangan ktp harus lapor polisi dulu?",ktp_hilang,unknown,ktp_info,0.16666666666667
+baseline,"ktp ilang min",ktp_hilang,unknown,ktp_hilang,0.23
+baseline,"dompet saya dicopet ktp ikut hilang",ktp_hilang,unknown,ktp_info,0.16666666666667
+baseline,"ktp saya rusak bisa diganti?",ktp_rusak,unknown,ktp_info,0.16666666666667
+baseline,"ktp patah gimana gantinya",ktp_rusak,unknown,ktp_info,0.16666666666667
+baseline,"e-ktp sobek bisa cetak ulang ga",ktp_rusak,unknown,ktp_info,0.16666666666667
+baseline,"ktp rusak kena air",ktp_rusak,ktp_rusak,ktp_rusak,1
+baseline,"anak saya baru 17 tahun mau bikin ktp pertama kali",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,1
+baseline,"buat ktp pertama syaratnya apa",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.36
+baseline,"umur 17 tahun sudah bisa rekam ktp?",ktp_pertama_kali,unknown,ktp_pertama_kali,0.26
+baseline,"pemula ktp perekaman pertama dimana",ktp_pertama_kali,unknown,ktp_info,0.16666666666667
+baseline,"saya pindah rumah ktp harus diganti?",ktp_pindah,unknown,ktp_info,0.16666666666667
+baseline,"ganti alamat ktp caranya",ktp_pindah,unknown,ktp_pindah,0.3
+baseline,"ktp pindah alamat ke ponorogo",ktp_pindah,ktp_pindah,ktp_pindah,1
+baseline,"pindah domisili dari madiun ke ponorogo urus ktpnya gimana",ktp_pindah,unknown,unknown,0
+baseline,"mau ubah data ktp status sudah menikah",ktp_update_data,unknown,ktp_update_data,0.3
+baseline,"update data ktp pekerjaan",ktp_update_data,ktp_update_data,ktp_update_data,0.9
+baseline,"salah nama di ktp gimana benerinnya",ktp_update_data,unknown,ktp_info,0.16666666666667
+baseline,"perbarui data e-ktp",ktp_update_data,unknown,ktp_info,0.16666666666667
+baseline,"masa berlaku ktp sampai kapan",ktp_masa_berlaku,ktp_masa_berlaku,ktp_masa_berlaku,1
+baseline,"ktp saya expired apa harus perpanjang?",ktp_masa_berlaku,unknown,ktp_info,0.16666666666667
+baseline,"e-ktp berlaku seumur hidup kah",ktp_masa_berlaku,unknown,ktp_info,0.16666666666667
+baseline,"apa itu e-ktp",ktp_elektronik,unknown,ktp_info,0.16666666666667
+baseline,"bedanya ktp elektronik sama ktp biasa apa",ktp_elektronik,unknown,ktp_info,0.26666666666667
+baseline,"ktp elektronik itu apa sih",ktp_elektronik,unknown,ktp_elektronik,0.3
+baseline,"cara buat kartu keluarga",kk_info,kk_info,kk_info,1
+baseline,"bikin kk baru syaratnya apa",kk_info,unknown,kk_info,0.16
+baseline,"gimana cara urus kartu keluarga",kk_info,kk_info,kk_info,0.305
+baseline,"mau buat kk setelah menikah",kk_info,unknown,kk_info,0.235
+baseline,"prosedur pembuatan kk",kk_info,unknown,kk_info,0.08
+baseline,"tambah anggota keluarga di kk",kk_tambah_anggota,kk_tambah_anggota,kk_tambah_anggota,1
+baseline,"anak baru lahir mau dimasukkan ke kk",kk_tambah_anggota,unknown,kk_info,0.08
+baseline,"cara tambah nama di kartu keluarga",kk_tambah_anggota,kk_info,kk_info,0.305
+baseline,"masukkan istri ke kk saya",kk_tambah_anggota,unknown,kk_info,0.08
+baseline,"bapak saya meninggal namanya dihapus dari kk gimana",kk_kurang_anggota,unknown,kk_info,0.08
+baseline,"kurangi anggota kk",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,1
+baseline,"hapus anggota keluarga yang sudah pindah",kk_kurang_anggota,unknown,kk_kurang_anggota,0.2
+baseline,"kk hilang",kk_hilang,kk_hilang,kk_hilang,1
+baseline,"kartu keluarga saya hilang waktu banjir",kk_hilang,unknown,kk_info,0.23
+baseline,"kk ilang ngurusnya gmn",kk_hilang,unknown,kk_hilang,0.25
+baseline,"kehilangan kartu keluarga apa syaratnya",kk_hilang,unknown,kk_info,0.23
+baseline,"kk saya rusak",kk_rusak,unknown,kk_info,0.08
+baseline,"kartu keluarga sobek bisa dicetak ulang?",kk_rusak,unknown,kk_info,0.23
+baseline,"kk robek dan basah",kk_rusak,unknown,kk_info,0.08
+baseline,"saya mau pisah kk dari orang tua",kk_pisah,unknown,kk_info,0.08
+baseline,"pisah kk setelah menikah",kk_pisah,kk_pisah,kk_pisah,1
+baseline,"mau bikin kk sendiri terpisah",kk_pisah,unknown,kk_info,0.16
+baseline,"cara buat akta kelahiran",akta_kelahiran,akta_kelahiran,akta_kelahiran,1
+baseline,"bikin akte lahir syaratnya apa aja",akta_kelahiran,unknown,akta_kelahiran,0.1
+baseline,"syarat akta kelahiran anak",akta_kelahiran,unknown,akta_kelahiran,0.25
+baseline,"urus akta kelahiran di mana",akta_kelahiran,unknown,akta_kelahiran,0.25
+baseline,"prosedur pembuatan akta lahir",akta_kelahiran,unknown,unknown,0
+baseline,"akta terlambat",akta_terlambat,akta_terlambat,akta_terlambat,1
+baseline,"akta kelahiran anak terlambat 2 tahun bisa?",akta_terlambat,unknown,akta_kelahiran,0.25
+baseline,"telat bikin akta lahir gimana",akta_terlambat,unknown,unknown,0
+baseline,"anak saya sudah 5 tahun belum punya akta",akta_terlambat,unknown,unknown,0
+baseline,"akta kelahiran hilang",akta_hilang,akta_hilang,akta_hilang,1
+baseline,"akte lahir saya ilang mau cetak lagi",akta_hilang,unknown,akta_kelahiran,0.1
+baseline,"kehilangan akta kelahiran gimana",akta_hilang,unknown,akta_hilang,0.3
+baseline,"akta bayi baru lahir",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,1
+baseline,"bayi saya baru lahir kemarin urus aktanya gimana",akta_bayi_baru_lahir,unknown,unknown,0
+baseline,"bayi lahir di rumah sakit akta langsung jadi?",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,0.325
+baseline,"cara buat akta kematian",akta_kematian,akta_kematian,akta_kematian,1
+baseline,"nenek meninggal mau urus akta kematian",akta_kematian,unknown,akta_kematian,0.25
+baseline,"syarat surat kematian apa saja",akta_kematian,unknown,info_umum,0.28
+baseline,"akte meninggal ngurusnya dimana",akta_kematian,unknown,akta_kematian,0.1
+baseline,"akta perkawinan",akta_nikah,akta_nikah,akta_nikah,1
+baseline,"cara buat akta nikah",akta_nikah,akta_nikah,akta_nikah,0.35
+baseline,"menikah non muslim catat akta perkawinan dimana",akta_nikah,akta_nikah,akta_nikah,1
+baseline,"akta perceraian",akta_cerai,akta_cerai,akta_cerai,1
+baseline,"urus akta cerai syaratnya",akta_cerai,unknown,akta_cerai,0.25
+baseline,"sudah bercerai bagaimana mencatatkannya",akta_cerai,unknown,akta_cerai,0.1
+baseline,"jam buka",jam_operasional,jam_operasional,jam_operasional,1
+baseline,"jam buka dukcapil hari sabtu",jam_operasional,unknown,unknown,0
+baseline,"dukcapil buka jam berapa ya",jam_operasional,unknown,biaya,0.20714285714286
+baseline,"jam kerja kantor dukcapil",jam_operasional,unknown,lokasi,0.21666666666667
+baseline,"kapan buka min hari ini",jam_operasional,unknown,jam_operasional,0.21666666666667
+baseline,"jam operasional pelayanan",jam_operasional,unknown,jam_operasional,0.21666666666667
+baseline,"alamat dukcapil",lokasi,lokasi,lokasi,1
+baseline,"alamat dukcapil dimana",lokasi,lokasi,lokasi,1
+baseline,"kantor dukcapil ponorogo di mana ya",lokasi,unknown,lokasi,0.28333333333333
+baseline,"lokasi kantornya dimana min",lokasi,unknown,lokasi,0.13333333333333
+baseline,"dukcapil ponorogo letaknya di jalan apa",lokasi,unknown,unknown,0
+baseline,"nomor telepon",kontak,kontak,kontak,1
+baseline,"nomor telepon dukcapil berapa",kontak,kontak,kontak,1
+baseline,"bisa hubungi via email?",kontak,unknown,kontak,0.13333333333333
+baseline,"kontak admin yang bisa dihubungi",kontak,unknown,kontak,0.13333333333333
+baseline,"berapa biaya",biaya,biaya,biaya,1
+baseline,"berapa biaya bikin kk",biaya,biaya,biaya,1
+baseline,"buat ktp bayar ga?",biaya,ktp_info,ktp_info,0.33333333333333
+baseline,"apakah gratis urus akta",biaya,unknown,biaya,0.057142857142857
+baseline,"ada tarifnya ga min",biaya,unknown,biaya,0.057142857142857
+baseline,"syarat umum",persyaratan_umum,persyaratan_umum,persyaratan_umum,1
+baseline,"persyaratan apa saja yang harus dibawa",persyaratan_umum,unknown,info_umum,0.28
+baseline,"dokumen apa yang perlu disiapkan",persyaratan_umum,unknown,persyaratan_umum,0.08
+baseline,"cek status",cek_status,cek_status,cek_status,1
+baseline,"ktp saya sudah jadi belum",cek_status,unknown,ktp_info,0.16666666666667
+baseline,"cek status permohonan kk",cek_status,cek_status,cek_status,1
+baseline,"kapan jadi akta saya",cek_status,unknown,cek_status,0.066666666666667
+baseline,"tracking pengajuan saya",cek_status,unknown,cek_status,0.066666666666667
+baseline,"layanan online",layanan_online,layanan_online,layanan_online,1
+baseline,"bisa urus secara online ga",layanan_online,unknown,layanan_online,0.21666666666667
+baseline,"ada aplikasi daring untuk dukcapil?",layanan_online,unknown,layanan_online,0.13333333333333
+baseline,"booking antrian lewat website",layanan_online,unknown,layanan_online,0.13333333333333
+baseline,"apa saja layanan",info_umum,info_umum,info_umum,1
+baseline,"layanan apa saja yang ada di dukcapil",info_umum,info_umum,info_umum,0.46
+baseline,"jenis pelayanan dukcapil apa aja",info_umum,unknown,info_umum,0.26
+baseline,"berapa lama",waktu_proses,waktu_proses,waktu_proses,1
+baseline,"berapa lama proses buat ktp",waktu_proses,waktu_proses,waktu_proses,1
+baseline,"estimasi waktu jadi kk berapa hari",waktu_proses,unknown,waktu_proses,0.23
+baseline,"lama proses akta kelahiran",waktu_proses,unknown,akta_kelahiran,0.25
+baseline,komplain,keluhan,keluhan,keluhan,1
+baseline,"saya mau komplain pelayanannya lambat",keluhan,unknown,info_umum,0.16
+baseline,"mau lapor petugas tidak ramah",keluhan,unknown,unknown,0
+baseline,"pengaduan pelayanan",keluhan,unknown,info_umum,0.16
+baseline,"ada saran untuk dukcapil",keluhan,unknown,keluhan,0.066666666666667
+baseline,"harga cabai hari ini berapa",unknown,unknown,biaya,0.26428571428571
+baseline,"jadwal bus ke surabaya",unknown,unknown,unknown,0
+baseline,"cuaca besok gimana",unknown,unknown,unknown,0
+baseline,"cara daftar cpns",unknown,unknown,unknown,0
+baseline,dsfsdf,unknown,unknown,unknown,0
+baseline,"pinjam uang dong",unknown,unknown,unknown,0
+baseline,"resep nasi goreng",unknown,unknown,unknown,0
+baseline,"skor bola semalam",unknown,unknown,greeting,0.2
+original_logic,halo,greeting,greeting,greeting,1
+original_logic,"hai min",greeting,unknown,greeting,0.08
+original_logic,"selamat pagi kak",greeting,greeting,greeting,1
+original_logic,"Selamat siang admin dukcapil",greeting,greeting,greeting,1
+original_logic,"sore min",greeting,greeting,greeting,0.35
+original_logic,"assalamualaikum wr wb",greeting,greeting,greeting,1
+original_logic,"selamat malam",greeting,greeting,greeting,1
+original_logic,"terima kasih banyak ya",thanks,thanks,thanks,0.9667
+original_logic,"makasih min infonya",thanks,unknown,thanks,0.0667
+original_logic,"oke thx kak",thanks,unknown,thanks,0.0667
+original_logic,"terimakasih atas bantuannya",thanks,unknown,bantuan,0.16
+original_logic,"sampai jumpa",goodbye,goodbye,goodbye,1
+original_logic,"oke bye",goodbye,unknown,goodbye,0.08
+original_logic,"dadah min sampai ketemu lagi",goodbye,unknown,goodbye,0.23
+original_logic,"siapa kamu",bot_identity,bot_identity,bot_identity,1
+original_logic,"ini bot atau orang beneran?",bot_identity,unknown,bot_identity,0.08
+original_logic,"kamu siapa sih",bot_identity,bot_identity,bot_identity,0.38
+original_logic,"saya butuh bantuan",bantuan,bantuan,bantuan,1
+original_logic,"tolong bantu saya min",bantuan,unknown,bantuan,0.16
+original_logic,"bisa bantu saya ga?",bantuan,unknown,bantuan,0.08
+original_logic,"cara buat ktp",ktp_info,ktp_info,ktp_info,1
+original_logic,"syarat bikin ktp apa aja",ktp_info,unknown,ktp_info,0.2333
+original_logic,"Kak mau tanya syarat bikin KTP baru apa saja ya?",ktp_info,unknown,info_umum,0.28
+original_logic,"gimana cara bikin ktp",ktp_info,ktp_info,ktp_info,0.3333
+original_logic,"prosedur pembuatan ktp bagaimana?",ktp_info,unknown,ktp_info,0.2333
+original_logic,"mau buat e-ktp harus bawa apa",ktp_info,ktp_info,ktp_info,0.3333
+original_logic,"ktp saya hilang gimana",ktp_hilang,unknown,ktp_info,0.1667
+original_logic,"ktp hilang ngurusnya gimana",ktp_hilang,ktp_hilang,ktp_hilang,0.98
+original_logic,"Selamat pagi min ktp anak saya hilang kemarin di pasar cara ngurusnya gimana ya?",ktp_hilang,unknown,unknown,0
+original_logic,"kehilangan ktp harus lapor polisi dulu?",ktp_hilang,unknown,ktp_info,0.1667
+original_logic,"ktp ilang min",ktp_hilang,unknown,ktp_hilang,0.23
+original_logic,"dompet saya dicopet ktp ikut hilang",ktp_hilang,unknown,ktp_info,0.1667
+original_logic,"ktp saya rusak bisa diganti?",ktp_rusak,unknown,ktp_info,0.1667
+original_logic,"ktp patah gimana gantinya",ktp_rusak,unknown,ktp_info,0.1667
+original_logic,"e-ktp sobek bisa cetak ulang ga",ktp_rusak,unknown,ktp_elektronik,0.25
+original_logic,"ktp rusak kena air",ktp_rusak,ktp_rusak,ktp_rusak,1
+original_logic,"anak saya baru 17 tahun mau bikin ktp pertama kali",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,1
+original_logic,"buat ktp pertama syaratnya apa",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.36
+original_logic,"umur 17 tahun sudah bisa rekam ktp?",ktp_pertama_kali,unknown,ktp_pertama_kali,0.26
+original_logic,"pemula ktp perekaman pertama dimana",ktp_pertama_kali,unknown,ktp_info,0.1667
+original_logic,"saya pindah rumah ktp harus diganti?",ktp_pindah,unknown,ktp_info,0.1667
+original_logic,"ganti alamat ktp caranya",ktp_pindah,unknown,ktp_pindah,0.3
+original_logic,"ktp pindah alamat ke ponorogo",ktp_pindah,ktp_pindah,ktp_pindah,1
+original_logic,"pindah domisili dari madiun ke ponorogo urus ktpnya gimana",ktp_pindah,unknown,unknown,0
+original_logic,"mau ubah data ktp status sudah menikah",ktp_update_data,unknown,ktp_update_data,0.3
+original_logic,"update data ktp pekerjaan",ktp_update_data,ktp_update_data,ktp_update_data,0.9
+original_logic,"salah nama di ktp gimana benerinnya",ktp_update_data,unknown,ktp_info,0.1667
+original_logic,"perbarui data e-ktp",ktp_update_data,unknown,ktp_elektronik,0.25
+original_logic,"masa berlaku ktp sampai kapan",ktp_masa_berlaku,ktp_masa_berlaku,ktp_masa_berlaku,1
+original_logic,"ktp saya expired apa harus perpanjang?",ktp_masa_berlaku,unknown,ktp_info,0.1667
+original_logic,"e-ktp berlaku seumur hidup kah",ktp_masa_berlaku,unknown,ktp_elektronik,0.25
+original_logic,"apa itu e-ktp",ktp_elektronik,ktp_elektronik,ktp_elektronik,1
+original_logic,"bedanya ktp elektronik sama ktp biasa apa",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.325
+original_logic,"ktp elektronik itu apa sih",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.325
+original_logic,"cara buat kartu keluarga",kk_info,kk_info,kk_info,1
+original_logic,"bikin kk baru syaratnya apa",kk_info,unknown,kk_info,0.16
+original_logic,"gimana cara urus kartu keluarga",kk_info,kk_info,kk_info,0.305
+original_logic,"mau buat kk setelah menikah",kk_info,unknown,kk_info,0.235
+original_logic,"prosedur pembuatan kk",kk_info,unknown,kk_info,0.08
+original_logic,"tambah anggota keluarga di kk",kk_tambah_anggota,kk_tambah_anggota,kk_tambah_anggota,1
+original_logic,"anak baru lahir mau dimasukkan ke kk",kk_tambah_anggota,unknown,kk_info,0.08
+original_logic,"cara tambah nama di kartu keluarga",kk_tambah_anggota,kk_info,kk_info,0.305
+original_logic,"masukkan istri ke kk saya",kk_tambah_anggota,unknown,kk_info,0.08
+original_logic,"bapak saya meninggal namanya dihapus dari kk gimana",kk_kurang_anggota,unknown,kk_info,0.08
+original_logic,"kurangi anggota kk",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,1
+original_logic,"hapus anggota keluarga yang sudah pindah",kk_kurang_anggota,unknown,kk_kurang_anggota,0.2
+original_logic,"kk hilang",kk_hilang,kk_hilang,kk_hilang,1
+original_logic,"kartu keluarga saya hilang waktu banjir",kk_hilang,unknown,kk_info,0.23
+original_logic,"kk ilang ngurusnya gmn",kk_hilang,unknown,kk_hilang,0.25
+original_logic,"kehilangan kartu keluarga apa syaratnya",kk_hilang,unknown,kk_info,0.23
+original_logic,"kk saya rusak",kk_rusak,unknown,kk_info,0.08
+original_logic,"kartu keluarga sobek bisa dicetak ulang?",kk_rusak,unknown,kk_info,0.23
+original_logic,"kk robek dan basah",kk_rusak,unknown,kk_info,0.08
+original_logic,"saya mau pisah kk dari orang tua",kk_pisah,unknown,kk_info,0.08
+original_logic,"pisah kk setelah menikah",kk_pisah,kk_pisah,kk_pisah,1
+original_logic,"mau bikin kk sendiri terpisah",kk_pisah,unknown,kk_info,0.16
+original_logic,"cara buat akta kelahiran",akta_kelahiran,akta_kelahiran,akta_kelahiran,1
+original_logic,"bikin akte lahir syaratnya apa aja",akta_kelahiran,unknown,akta_kelahiran,0.1
+original_logic,"syarat akta kelahiran anak",akta_kelahiran,unknown,akta_kelahiran,0.25
+original_logic,"urus akta kelahiran di mana",akta_kelahiran,unknown,akta_kelahiran,0.25
+original_logic,"prosedur pembuatan akta lahir",akta_kelahiran,unknown,unknown,0
+original_logic,"akta terlambat",akta_terlambat,akta_terlambat,akta_terlambat,1
+original_logic,"akta kelahiran anak terlambat 2 tahun bisa?",akta_terlambat,unknown,akta_kelahiran,0.25
+original_logic,"telat bikin akta lahir gimana",akta_terlambat,unknown,unknown,0
+original_logic,"anak saya sudah 5 tahun belum punya akta",akta_terlambat,unknown,unknown,0
+original_logic,"akta kelahiran hilang",akta_hilang,akta_hilang,akta_hilang,1
+original_logic,"akte lahir saya ilang mau cetak lagi",akta_hilang,unknown,akta_kelahiran,0.1
+original_logic,"kehilangan akta kelahiran gimana",akta_hilang,unknown,akta_hilang,0.3
+original_logic,"akta bayi baru lahir",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,1
+original_logic,"bayi saya baru lahir kemarin urus aktanya gimana",akta_bayi_baru_lahir,unknown,unknown,0
+original_logic,"bayi lahir di rumah sakit akta langsung jadi?",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,0.325
+original_logic,"cara buat akta kematian",akta_kematian,akta_kematian,akta_kematian,1
+original_logic,"nenek meninggal mau urus akta kematian",akta_kematian,unknown,akta_kematian,0.25
+original_logic,"syarat surat kematian apa saja",akta_kematian,unknown,info_umum,0.28
+original_logic,"akte meninggal ngurusnya dimana",akta_kematian,unknown,akta_kematian,0.1
+original_logic,"akta perkawinan",akta_nikah,akta_nikah,akta_nikah,1
+original_logic,"cara buat akta nikah",akta_nikah,akta_nikah,akta_nikah,0.35
+original_logic,"menikah non muslim catat akta perkawinan dimana",akta_nikah,akta_nikah,akta_nikah,1
+original_logic,"akta perceraian",akta_cerai,akta_cerai,akta_cerai,1
+original_logic,"urus akta cerai syaratnya",akta_cerai,unknown,akta_cerai,0.25
+original_logic,"sudah bercerai bagaimana mencatatkannya",akta_cerai,unknown,akta_cerai,0.1
+original_logic,"jam buka",jam_operasional,jam_operasional,jam_operasional,1
+original_logic,"jam buka dukcapil hari sabtu",jam_operasional,unknown,unknown,0
+original_logic,"dukcapil buka jam berapa ya",jam_operasional,unknown,biaya,0.2071
+original_logic,"jam kerja kantor dukcapil",jam_operasional,unknown,lokasi,0.2167
+original_logic,"kapan buka min hari ini",jam_operasional,unknown,jam_operasional,0.2167
+original_logic,"jam operasional pelayanan",jam_operasional,unknown,jam_operasional,0.2167
+original_logic,"alamat dukcapil",lokasi,lokasi,lokasi,1
+original_logic,"alamat dukcapil dimana",lokasi,lokasi,lokasi,1
+original_logic,"kantor dukcapil ponorogo di mana ya",lokasi,unknown,lokasi,0.2833
+original_logic,"lokasi kantornya dimana min",lokasi,unknown,lokasi,0.1333
+original_logic,"dukcapil ponorogo letaknya di jalan apa",lokasi,unknown,unknown,0
+original_logic,"nomor telepon",kontak,kontak,kontak,1
+original_logic,"nomor telepon dukcapil berapa",kontak,kontak,kontak,1
+original_logic,"bisa hubungi via email?",kontak,unknown,kontak,0.1333
+original_logic,"kontak admin yang bisa dihubungi",kontak,unknown,kontak,0.1333
+original_logic,"berapa biaya",biaya,biaya,biaya,1
+original_logic,"berapa biaya bikin kk",biaya,biaya,biaya,1
+original_logic,"buat ktp bayar ga?",biaya,ktp_info,ktp_info,0.3333
+original_logic,"apakah gratis urus akta",biaya,unknown,biaya,0.0571
+original_logic,"ada tarifnya ga min",biaya,unknown,biaya,0.0571
+original_logic,"syarat umum",persyaratan_umum,persyaratan_umum,persyaratan_umum,1
+original_logic,"persyaratan apa saja yang harus dibawa",persyaratan_umum,unknown,info_umum,0.28
+original_logic,"dokumen apa yang perlu disiapkan",persyaratan_umum,unknown,persyaratan_umum,0.08
+original_logic,"cek status",cek_status,cek_status,cek_status,1
+original_logic,"ktp saya sudah jadi belum",cek_status,unknown,ktp_info,0.1667
+original_logic,"cek status permohonan kk",cek_status,cek_status,cek_status,1
+original_logic,"kapan jadi akta saya",cek_status,unknown,cek_status,0.0667
+original_logic,"tracking pengajuan saya",cek_status,unknown,cek_status,0.0667
+original_logic,"layanan online",layanan_online,layanan_online,layanan_online,1
+original_logic,"bisa urus secara online ga",layanan_online,unknown,layanan_online,0.2167
+original_logic,"ada aplikasi daring untuk dukcapil?",layanan_online,unknown,layanan_online,0.1333
+original_logic,"booking antrian lewat website",layanan_online,unknown,layanan_online,0.1333
+original_logic,"apa saja layanan",info_umum,info_umum,info_umum,1
+original_logic,"layanan apa saja yang ada di dukcapil",info_umum,info_umum,info_umum,0.46
+original_logic,"jenis pelayanan dukcapil apa aja",info_umum,unknown,info_umum,0.26
+original_logic,"berapa lama",waktu_proses,waktu_proses,waktu_proses,1
+original_logic,"berapa lama proses buat ktp",waktu_proses,waktu_proses,waktu_proses,1
+original_logic,"estimasi waktu jadi kk berapa hari",waktu_proses,unknown,waktu_proses,0.23
+original_logic,"lama proses akta kelahiran",waktu_proses,unknown,akta_kelahiran,0.25
+original_logic,komplain,keluhan,keluhan,keluhan,1
+original_logic,"saya mau komplain pelayanannya lambat",keluhan,unknown,info_umum,0.16
+original_logic,"mau lapor petugas tidak ramah",keluhan,unknown,unknown,0
+original_logic,"pengaduan pelayanan",keluhan,unknown,info_umum,0.16
+original_logic,"ada saran untuk dukcapil",keluhan,unknown,keluhan,0.0667
+original_logic,"harga cabai hari ini berapa",unknown,unknown,biaya,0.2643
+original_logic,"jadwal bus ke surabaya",unknown,unknown,unknown,0
+original_logic,"cuaca besok gimana",unknown,unknown,unknown,0
+original_logic,"cara daftar cpns",unknown,unknown,unknown,0
+original_logic,dsfsdf,unknown,unknown,unknown,0
+original_logic,"pinjam uang dong",unknown,unknown,unknown,0
+original_logic,"resep nasi goreng",unknown,unknown,unknown,0
+original_logic,"skor bola semalam",unknown,unknown,greeting,0.2
+N,halo,greeting,greeting,greeting,1
+N,"hai min",greeting,unknown,greeting,0.08
+N,"selamat pagi kak",greeting,greeting,greeting,1
+N,"Selamat siang admin dukcapil",greeting,greeting,greeting,1
+N,"sore min",greeting,greeting,greeting,0.35
+N,"assalamualaikum wr wb",greeting,greeting,greeting,1
+N,"selamat malam",greeting,greeting,greeting,1
+N,"terima kasih banyak ya",thanks,thanks,thanks,1
+N,"makasih min infonya",thanks,thanks,thanks,1
+N,"oke thx kak",thanks,thanks,thanks,1
+N,"terimakasih atas bantuannya",thanks,thanks,thanks,1
+N,"sampai jumpa",goodbye,goodbye,goodbye,1
+N,"oke bye",goodbye,unknown,goodbye,0.08
+N,"dadah min sampai ketemu lagi",goodbye,unknown,goodbye,0.23
+N,"siapa kamu",bot_identity,bot_identity,bot_identity,1
+N,"ini bot atau orang beneran?",bot_identity,unknown,bot_identity,0.08
+N,"kamu siapa sih",bot_identity,bot_identity,bot_identity,0.38
+N,"saya butuh bantuan",bantuan,bantuan,bantuan,1
+N,"tolong bantu saya min",bantuan,unknown,bantuan,0.16
+N,"bisa bantu saya ga?",bantuan,unknown,bantuan,0.08
+N,"cara buat ktp",ktp_info,ktp_info,ktp_info,1
+N,"syarat bikin ktp apa aja",ktp_info,ktp_info,ktp_info,0.4
+N,"Kak mau tanya syarat bikin KTP baru apa saja ya?",ktp_info,unknown,info_umum,0.28
+N,"gimana cara bikin ktp",ktp_info,ktp_info,ktp_info,1
+N,"prosedur pembuatan ktp bagaimana?",ktp_info,unknown,ktp_info,0.2333
+N,"mau buat e-ktp harus bawa apa",ktp_info,ktp_elektronik,ktp_elektronik,0.4
+N,"ktp saya hilang gimana",ktp_hilang,unknown,ktp_info,0.1667
+N,"ktp hilang ngurusnya gimana",ktp_hilang,ktp_hilang,ktp_hilang,1
+N,"Selamat pagi min ktp anak saya hilang kemarin di pasar cara ngurusnya gimana ya?",ktp_hilang,unknown,unknown,0
+N,"kehilangan ktp harus lapor polisi dulu?",ktp_hilang,unknown,ktp_info,0.1667
+N,"ktp ilang min",ktp_hilang,ktp_hilang,ktp_hilang,1
+N,"dompet saya dicopet ktp ikut hilang",ktp_hilang,unknown,ktp_info,0.1667
+N,"ktp saya rusak bisa diganti?",ktp_rusak,unknown,ktp_info,0.1667
+N,"ktp patah gimana gantinya",ktp_rusak,unknown,ktp_info,0.1667
+N,"e-ktp sobek bisa cetak ulang ga",ktp_rusak,unknown,ktp_elektronik,0.3
+N,"ktp rusak kena air",ktp_rusak,ktp_rusak,ktp_rusak,1
+N,"anak saya baru 17 tahun mau bikin ktp pertama kali",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,1
+N,"buat ktp pertama syaratnya apa",ktp_pertama_kali,ktp_info,ktp_info,0.4
+N,"umur 17 tahun sudah bisa rekam ktp?",ktp_pertama_kali,unknown,ktp_pertama_kali,0.26
+N,"pemula ktp perekaman pertama dimana",ktp_pertama_kali,unknown,ktp_info,0.1667
+N,"saya pindah rumah ktp harus diganti?",ktp_pindah,unknown,ktp_info,0.1667
+N,"ganti alamat ktp caranya",ktp_pindah,unknown,ktp_pindah,0.3
+N,"ktp pindah alamat ke ponorogo",ktp_pindah,ktp_pindah,ktp_pindah,1
+N,"pindah domisili dari madiun ke ponorogo urus ktpnya gimana",ktp_pindah,unknown,unknown,0
+N,"mau ubah data ktp status sudah menikah",ktp_update_data,unknown,ktp_update_data,0.3
+N,"update data ktp pekerjaan",ktp_update_data,ktp_update_data,ktp_update_data,0.9
+N,"salah nama di ktp gimana benerinnya",ktp_update_data,unknown,ktp_info,0.1667
+N,"perbarui data e-ktp",ktp_update_data,unknown,ktp_elektronik,0.3
+N,"masa berlaku ktp sampai kapan",ktp_masa_berlaku,ktp_masa_berlaku,ktp_masa_berlaku,1
+N,"ktp saya expired apa harus perpanjang?",ktp_masa_berlaku,unknown,ktp_info,0.1667
+N,"e-ktp berlaku seumur hidup kah",ktp_masa_berlaku,unknown,ktp_elektronik,0.3
+N,"apa itu e-ktp",ktp_elektronik,ktp_elektronik,ktp_elektronik,1
+N,"bedanya ktp elektronik sama ktp biasa apa",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.4
+N,"ktp elektronik itu apa sih",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.5
+N,"cara buat kartu keluarga",kk_info,kk_info,kk_info,1
+N,"bikin kk baru syaratnya apa",kk_info,kk_info,kk_info,0.52
+N,"gimana cara urus kartu keluarga",kk_info,kk_info,kk_info,0.36
+N,"mau buat kk setelah menikah",kk_info,kk_info,kk_info,0.52
+N,"prosedur pembuatan kk",kk_info,unknown,kk_info,0.26
+N,"tambah anggota keluarga di kk",kk_tambah_anggota,kk_tambah_anggota,kk_tambah_anggota,1
+N,"anak baru lahir mau dimasukkan ke kk",kk_tambah_anggota,unknown,kk_info,0.26
+N,"cara tambah nama di kartu keluarga",kk_tambah_anggota,kk_info,kk_info,0.36
+N,"masukkan istri ke kk saya",kk_tambah_anggota,unknown,kk_info,0.26
+N,"bapak saya meninggal namanya dihapus dari kk gimana",kk_kurang_anggota,unknown,unknown,0
+N,"kurangi anggota kk",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,1
+N,"hapus anggota keluarga yang sudah pindah",kk_kurang_anggota,unknown,kk_kurang_anggota,0.2
+N,"kk hilang",kk_hilang,kk_hilang,kk_hilang,1
+N,"kartu keluarga saya hilang waktu banjir",kk_hilang,unknown,kk_info,0.26
+N,"kk ilang ngurusnya gmn",kk_hilang,kk_hilang,kk_hilang,1
+N,"kehilangan kartu keluarga apa syaratnya",kk_hilang,unknown,kk_info,0.26
+N,"kk saya rusak",kk_rusak,unknown,kk_info,0.26
+N,"kartu keluarga sobek bisa dicetak ulang?",kk_rusak,unknown,kk_info,0.26
+N,"kk robek dan basah",kk_rusak,unknown,kk_info,0.26
+N,"saya mau pisah kk dari orang tua",kk_pisah,unknown,kk_info,0.26
+N,"pisah kk setelah menikah",kk_pisah,kk_pisah,kk_pisah,1
+N,"mau bikin kk sendiri terpisah",kk_pisah,kk_info,kk_info,0.52
+N,"cara buat akta kelahiran",akta_kelahiran,akta_kelahiran,akta_kelahiran,1
+N,"bikin akte lahir syaratnya apa aja",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.35
+N,"syarat akta kelahiran anak",akta_kelahiran,unknown,akta_kelahiran,0.25
+N,"urus akta kelahiran di mana",akta_kelahiran,unknown,akta_kelahiran,0.25
+N,"prosedur pembuatan akta lahir",akta_kelahiran,unknown,akta_kelahiran,0.175
+N,"akta terlambat",akta_terlambat,akta_terlambat,akta_terlambat,1
+N,"akta kelahiran anak terlambat 2 tahun bisa?",akta_terlambat,unknown,akta_kelahiran,0.25
+N,"telat bikin akta lahir gimana",akta_terlambat,akta_kelahiran,akta_kelahiran,0.35
+N,"anak saya sudah 5 tahun belum punya akta",akta_terlambat,unknown,unknown,0
+N,"akta kelahiran hilang",akta_hilang,akta_hilang,akta_hilang,1
+N,"akte lahir saya ilang mau cetak lagi",akta_hilang,unknown,akta_kelahiran,0.175
+N,"kehilangan akta kelahiran gimana",akta_hilang,unknown,akta_hilang,0.3
+N,"akta bayi baru lahir",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,1
+N,"bayi saya baru lahir kemarin urus aktanya gimana",akta_bayi_baru_lahir,unknown,unknown,0
+N,"bayi lahir di rumah sakit akta langsung jadi?",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,0.325
+N,"cara buat akta kematian",akta_kematian,akta_kematian,akta_kematian,1
+N,"nenek meninggal mau urus akta kematian",akta_kematian,unknown,akta_kematian,0.25
+N,"syarat surat kematian apa saja",akta_kematian,unknown,info_umum,0.28
+N,"akte meninggal ngurusnya dimana",akta_kematian,unknown,akta_kematian,0.175
+N,"akta perkawinan",akta_nikah,akta_nikah,akta_nikah,1
+N,"cara buat akta nikah",akta_nikah,akta_nikah,akta_nikah,0.35
+N,"menikah non muslim catat akta perkawinan dimana",akta_nikah,akta_nikah,akta_nikah,1
+N,"akta perceraian",akta_cerai,akta_cerai,akta_cerai,1
+N,"urus akta cerai syaratnya",akta_cerai,unknown,akta_cerai,0.25
+N,"sudah bercerai bagaimana mencatatkannya",akta_cerai,unknown,akta_cerai,0.1
+N,"jam buka",jam_operasional,jam_operasional,jam_operasional,1
+N,"jam buka dukcapil hari sabtu",jam_operasional,unknown,unknown,0
+N,"dukcapil buka jam berapa ya",jam_operasional,unknown,biaya,0.2071
+N,"jam kerja kantor dukcapil",jam_operasional,unknown,lokasi,0.2167
+N,"kapan buka min hari ini",jam_operasional,unknown,jam_operasional,0.2167
+N,"jam operasional pelayanan",jam_operasional,unknown,jam_operasional,0.2167
+N,"alamat dukcapil",lokasi,lokasi,lokasi,1
+N,"alamat dukcapil dimana",lokasi,lokasi,lokasi,1
+N,"kantor dukcapil ponorogo di mana ya",lokasi,lokasi,lokasi,0.35
+N,"lokasi kantornya dimana min",lokasi,unknown,lokasi,0.2
+N,"dukcapil ponorogo letaknya di jalan apa",lokasi,unknown,unknown,0
+N,"nomor telepon",kontak,kontak,kontak,1
+N,"nomor telepon dukcapil berapa",kontak,kontak,kontak,1
+N,"bisa hubungi via email?",kontak,unknown,kontak,0.1333
+N,"kontak admin yang bisa dihubungi",kontak,unknown,kontak,0.1333
+N,"berapa biaya",biaya,biaya,biaya,1
+N,"berapa biaya bikin kk",biaya,biaya,biaya,1
+N,"buat ktp bayar ga?",biaya,ktp_info,ktp_info,0.4
+N,"apakah gratis urus akta",biaya,unknown,biaya,0.0571
+N,"ada tarifnya ga min",biaya,unknown,biaya,0.0571
+N,"syarat umum",persyaratan_umum,persyaratan_umum,persyaratan_umum,1
+N,"persyaratan apa saja yang harus dibawa",persyaratan_umum,unknown,info_umum,0.28
+N,"dokumen apa yang perlu disiapkan",persyaratan_umum,unknown,persyaratan_umum,0.08
+N,"cek status",cek_status,cek_status,cek_status,1
+N,"ktp saya sudah jadi belum",cek_status,unknown,ktp_info,0.1667
+N,"cek status permohonan kk",cek_status,cek_status,cek_status,1
+N,"kapan jadi akta saya",cek_status,unknown,cek_status,0.0667
+N,"tracking pengajuan saya",cek_status,unknown,cek_status,0.0667
+N,"layanan online",layanan_online,layanan_online,layanan_online,1
+N,"bisa urus secara online ga",layanan_online,unknown,layanan_online,0.2167
+N,"ada aplikasi daring untuk dukcapil?",layanan_online,unknown,layanan_online,0.1333
+N,"booking antrian lewat website",layanan_online,unknown,layanan_online,0.1333
+N,"apa saja layanan",info_umum,info_umum,info_umum,1
+N,"layanan apa saja yang ada di dukcapil",info_umum,info_umum,info_umum,0.46
+N,"jenis pelayanan dukcapil apa aja",info_umum,info_umum,info_umum,0.44
+N,"berapa lama",waktu_proses,waktu_proses,waktu_proses,1
+N,"berapa lama proses buat ktp",waktu_proses,waktu_proses,waktu_proses,1
+N,"estimasi waktu jadi kk berapa hari",waktu_proses,unknown,kk_info,0.26
+N,"lama proses akta kelahiran",waktu_proses,unknown,akta_kelahiran,0.25
+N,komplain,keluhan,keluhan,keluhan,1
+N,"saya mau komplain pelayanannya lambat",keluhan,unknown,info_umum,0.16
+N,"mau lapor petugas tidak ramah",keluhan,unknown,unknown,0
+N,"pengaduan pelayanan",keluhan,unknown,info_umum,0.16
+N,"ada saran untuk dukcapil",keluhan,unknown,keluhan,0.0667
+N,"harga cabai hari ini berapa",unknown,unknown,biaya,0.2643
+N,"jadwal bus ke surabaya",unknown,unknown,unknown,0
+N,"cuaca besok gimana",unknown,unknown,unknown,0
+N,"cara daftar cpns",unknown,unknown,unknown,0
+N,dsfsdf,unknown,unknown,unknown,0
+N,"pinjam uang dong",unknown,unknown,unknown,0
+N,"resep nasi goreng",unknown,unknown,unknown,0
+N,"skor bola semalam",unknown,unknown,greeting,0.2
+S,halo,greeting,greeting,greeting,1
+S,"hai min",greeting,unknown,greeting,0.08
+S,"selamat pagi kak",greeting,greeting,greeting,1
+S,"Selamat siang admin dukcapil",greeting,greeting,greeting,1
+S,"sore min",greeting,greeting,greeting,0.35
+S,"assalamualaikum wr wb",greeting,greeting,greeting,1
+S,"selamat malam",greeting,greeting,greeting,1
+S,"terima kasih banyak ya",thanks,thanks,thanks,0.9667
+S,"makasih min infonya",thanks,unknown,thanks,0.0667
+S,"oke thx kak",thanks,unknown,thanks,0.0667
+S,"terimakasih atas bantuannya",thanks,bantuan,bantuan,0.31
+S,"sampai jumpa",goodbye,goodbye,goodbye,1
+S,"oke bye",goodbye,unknown,goodbye,0.08
+S,"dadah min sampai ketemu lagi",goodbye,unknown,goodbye,0.23
+S,"siapa kamu",bot_identity,bot_identity,bot_identity,1
+S,"ini bot atau orang beneran?",bot_identity,unknown,bot_identity,0.08
+S,"kamu siapa sih",bot_identity,bot_identity,bot_identity,0.38
+S,"saya butuh bantuan",bantuan,bantuan,bantuan,1
+S,"tolong bantu saya min",bantuan,bantuan,bantuan,0.39
+S,"bisa bantu saya ga?",bantuan,bantuan,bantuan,0.31
+S,"cara buat ktp",ktp_info,ktp_info,ktp_info,1
+S,"syarat bikin ktp apa aja",ktp_info,persyaratan_umum,persyaratan_umum,0.31
+S,"Kak mau tanya syarat bikin KTP baru apa saja ya?",ktp_info,unknown,unknown,0
+S,"gimana cara bikin ktp",ktp_info,ktp_info,ktp_info,0.3333
+S,"prosedur pembuatan ktp bagaimana?",ktp_info,ktp_info,ktp_info,0.4
+S,"mau buat e-ktp harus bawa apa",ktp_info,ktp_info,ktp_info,0.3333
+S,"ktp saya hilang gimana",ktp_hilang,unknown,ktp_info,0.1667
+S,"ktp hilang ngurusnya gimana",ktp_hilang,ktp_hilang,ktp_hilang,0.98
+S,"Selamat pagi min ktp anak saya hilang kemarin di pasar cara ngurusnya gimana ya?",ktp_hilang,unknown,unknown,0
+S,"kehilangan ktp harus lapor polisi dulu?",ktp_hilang,unknown,ktp_info,0.1667
+S,"ktp ilang min",ktp_hilang,unknown,ktp_hilang,0.23
+S,"dompet saya dicopet ktp ikut hilang",ktp_hilang,unknown,ktp_info,0.1667
+S,"ktp saya rusak bisa diganti?",ktp_rusak,unknown,ktp_info,0.1667
+S,"ktp patah gimana gantinya",ktp_rusak,unknown,ktp_info,0.1667
+S,"e-ktp sobek bisa cetak ulang ga",ktp_rusak,unknown,ktp_elektronik,0.25
+S,"ktp rusak kena air",ktp_rusak,ktp_rusak,ktp_rusak,1
+S,"anak saya baru 17 tahun mau bikin ktp pertama kali",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,1
+S,"buat ktp pertama syaratnya apa",ktp_pertama_kali,ktp_info,ktp_info,0.4
+S,"umur 17 tahun sudah bisa rekam ktp?",ktp_pertama_kali,unknown,ktp_pertama_kali,0.26
+S,"pemula ktp perekaman pertama dimana",ktp_pertama_kali,unknown,ktp_info,0.1667
+S,"saya pindah rumah ktp harus diganti?",ktp_pindah,unknown,ktp_info,0.1667
+S,"ganti alamat ktp caranya",ktp_pindah,unknown,ktp_pindah,0.3
+S,"ktp pindah alamat ke ponorogo",ktp_pindah,ktp_pindah,ktp_pindah,1
+S,"pindah domisili dari madiun ke ponorogo urus ktpnya gimana",ktp_pindah,unknown,unknown,0
+S,"mau ubah data ktp status sudah menikah",ktp_update_data,unknown,ktp_update_data,0.3
+S,"update data ktp pekerjaan",ktp_update_data,ktp_update_data,ktp_update_data,0.9
+S,"salah nama di ktp gimana benerinnya",ktp_update_data,unknown,ktp_info,0.1667
+S,"perbarui data e-ktp",ktp_update_data,unknown,ktp_elektronik,0.25
+S,"masa berlaku ktp sampai kapan",ktp_masa_berlaku,ktp_masa_berlaku,ktp_masa_berlaku,1
+S,"ktp saya expired apa harus perpanjang?",ktp_masa_berlaku,unknown,ktp_info,0.1667
+S,"e-ktp berlaku seumur hidup kah",ktp_masa_berlaku,unknown,ktp_elektronik,0.25
+S,"apa itu e-ktp",ktp_elektronik,ktp_elektronik,ktp_elektronik,1
+S,"bedanya ktp elektronik sama ktp biasa apa",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.325
+S,"ktp elektronik itu apa sih",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.325
+S,"cara buat kartu keluarga",kk_info,kk_info,kk_info,1
+S,"bikin kk baru syaratnya apa",kk_info,persyaratan_umum,persyaratan_umum,0.31
+S,"gimana cara urus kartu keluarga",kk_info,kk_info,kk_info,0.305
+S,"mau buat kk setelah menikah",kk_info,unknown,kk_info,0.235
+S,"prosedur pembuatan kk",kk_info,unknown,kk_info,0.235
+S,"tambah anggota keluarga di kk",kk_tambah_anggota,kk_tambah_anggota,kk_tambah_anggota,1
+S,"anak baru lahir mau dimasukkan ke kk",kk_tambah_anggota,unknown,kk_info,0.08
+S,"cara tambah nama di kartu keluarga",kk_tambah_anggota,kk_info,kk_info,0.305
+S,"masukkan istri ke kk saya",kk_tambah_anggota,unknown,kk_info,0.08
+S,"bapak saya meninggal namanya dihapus dari kk gimana",kk_kurang_anggota,unknown,kk_info,0.08
+S,"kurangi anggota kk",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,1
+S,"hapus anggota keluarga yang sudah pindah",kk_kurang_anggota,unknown,kk_kurang_anggota,0.2
+S,"kk hilang",kk_hilang,kk_hilang,kk_hilang,1
+S,"kartu keluarga saya hilang waktu banjir",kk_hilang,unknown,kk_info,0.23
+S,"kk ilang ngurusnya gmn",kk_hilang,unknown,kk_hilang,0.25
+S,"kehilangan kartu keluarga apa syaratnya",kk_hilang,persyaratan_umum,persyaratan_umum,0.31
+S,"kk saya rusak",kk_rusak,unknown,kk_info,0.08
+S,"kartu keluarga sobek bisa dicetak ulang?",kk_rusak,unknown,kk_info,0.23
+S,"kk robek dan basah",kk_rusak,unknown,kk_info,0.08
+S,"saya mau pisah kk dari orang tua",kk_pisah,unknown,kk_info,0.08
+S,"pisah kk setelah menikah",kk_pisah,kk_pisah,kk_pisah,1
+S,"mau bikin kk sendiri terpisah",kk_pisah,kk_pisah,kk_pisah,0.4
+S,"cara buat akta kelahiran",akta_kelahiran,akta_kelahiran,akta_kelahiran,1
+S,"bikin akte lahir syaratnya apa aja",akta_kelahiran,persyaratan_umum,persyaratan_umum,0.31
+S,"syarat akta kelahiran anak",akta_kelahiran,persyaratan_umum,persyaratan_umum,0.31
+S,"urus akta kelahiran di mana",akta_kelahiran,unknown,akta_kelahiran,0.25
+S,"prosedur pembuatan akta lahir",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.425
+S,"akta terlambat",akta_terlambat,akta_terlambat,akta_terlambat,1
+S,"akta kelahiran anak terlambat 2 tahun bisa?",akta_terlambat,unknown,akta_kelahiran,0.25
+S,"telat bikin akta lahir gimana",akta_terlambat,akta_kelahiran,akta_kelahiran,0.35
+S,"anak saya sudah 5 tahun belum punya akta",akta_terlambat,unknown,unknown,0
+S,"akta kelahiran hilang",akta_hilang,akta_hilang,akta_hilang,1
+S,"akte lahir saya ilang mau cetak lagi",akta_hilang,unknown,akta_kelahiran,0.175
+S,"kehilangan akta kelahiran gimana",akta_hilang,akta_hilang,akta_hilang,0.4
+S,"akta bayi baru lahir",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,1
+S,"bayi saya baru lahir kemarin urus aktanya gimana",akta_bayi_baru_lahir,unknown,lokasi,0.0667
+S,"bayi lahir di rumah sakit akta langsung jadi?",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,0.325
+S,"cara buat akta kematian",akta_kematian,akta_kematian,akta_kematian,1
+S,"nenek meninggal mau urus akta kematian",akta_kematian,unknown,akta_kematian,0.25
+S,"syarat surat kematian apa saja",akta_kematian,persyaratan_umum,persyaratan_umum,0.31
+S,"akte meninggal ngurusnya dimana",akta_kematian,unknown,akta_kematian,0.1
+S,"akta perkawinan",akta_nikah,akta_nikah,akta_nikah,1
+S,"cara buat akta nikah",akta_nikah,akta_nikah,akta_nikah,0.35
+S,"menikah non muslim catat akta perkawinan dimana",akta_nikah,unknown,lokasi,0.0667
+S,"akta perceraian",akta_cerai,akta_cerai,akta_cerai,1
+S,"urus akta cerai syaratnya",akta_cerai,akta_cerai,akta_cerai,1
+S,"sudah bercerai bagaimana mencatatkannya",akta_cerai,unknown,akta_cerai,0.25
+S,"jam buka",jam_operasional,jam_operasional,jam_operasional,1
+S,"jam buka dukcapil hari sabtu",jam_operasional,unknown,unknown,0
+S,"dukcapil buka jam berapa ya",jam_operasional,unknown,biaya,0.2071
+S,"jam kerja kantor dukcapil",jam_operasional,unknown,lokasi,0.2167
+S,"kapan buka min hari ini",jam_operasional,unknown,jam_operasional,0.2167
+S,"jam operasional pelayanan",jam_operasional,unknown,info_umum,0.26
+S,"alamat dukcapil",lokasi,lokasi,lokasi,1
+S,"alamat dukcapil dimana",lokasi,lokasi,lokasi,1
+S,"kantor dukcapil ponorogo di mana ya",lokasi,lokasi,lokasi,0.35
+S,"lokasi kantornya dimana min",lokasi,unknown,lokasi,0.1333
+S,"dukcapil ponorogo letaknya di jalan apa",lokasi,unknown,unknown,0
+S,"nomor telepon",kontak,kontak,kontak,1
+S,"nomor telepon dukcapil berapa",kontak,kontak,kontak,1
+S,"bisa hubungi via email?",kontak,unknown,kontak,0.1333
+S,"kontak admin yang bisa dihubungi",kontak,unknown,kontak,0.1333
+S,"berapa biaya",biaya,biaya,biaya,1
+S,"berapa biaya bikin kk",biaya,biaya,biaya,1
+S,"buat ktp bayar ga?",biaya,ktp_info,ktp_info,0.4
+S,"apakah gratis urus akta",biaya,unknown,biaya,0.0571
+S,"ada tarifnya ga min",biaya,unknown,biaya,0.0571
+S,"syarat umum",persyaratan_umum,persyaratan_umum,persyaratan_umum,1
+S,"persyaratan apa saja yang harus dibawa",persyaratan_umum,persyaratan_umum,persyaratan_umum,0.31
+S,"dokumen apa yang perlu disiapkan",persyaratan_umum,unknown,persyaratan_umum,0.08
+S,"cek status",cek_status,cek_status,cek_status,1
+S,"ktp saya sudah jadi belum",cek_status,unknown,ktp_info,0.1667
+S,"cek status permohonan kk",cek_status,cek_status,cek_status,1
+S,"kapan jadi akta saya",cek_status,unknown,cek_status,0.0667
+S,"tracking pengajuan saya",cek_status,unknown,cek_status,0.0667
+S,"layanan online",layanan_online,layanan_online,layanan_online,1
+S,"bisa urus secara online ga",layanan_online,unknown,layanan_online,0.2167
+S,"ada aplikasi daring untuk dukcapil?",layanan_online,unknown,layanan_online,0.1333
+S,"booking antrian lewat website",layanan_online,unknown,layanan_online,0.1333
+S,"apa saja layanan",info_umum,info_umum,info_umum,1
+S,"layanan apa saja yang ada di dukcapil",info_umum,info_umum,info_umum,0.54
+S,"jenis pelayanan dukcapil apa aja",info_umum,info_umum,info_umum,0.44
+S,"berapa lama",waktu_proses,waktu_proses,waktu_proses,1
+S,"berapa lama proses buat ktp",waktu_proses,waktu_proses,waktu_proses,1
+S,"estimasi waktu jadi kk berapa hari",waktu_proses,unknown,waktu_proses,0.23
+S,"lama proses akta kelahiran",waktu_proses,unknown,akta_kelahiran,0.25
+S,komplain,keluhan,keluhan,keluhan,1
+S,"saya mau komplain pelayanannya lambat",keluhan,unknown,info_umum,0.26
+S,"mau lapor petugas tidak ramah",keluhan,unknown,unknown,0
+S,"pengaduan pelayanan",keluhan,unknown,info_umum,0.26
+S,"ada saran untuk dukcapil",keluhan,unknown,keluhan,0.0667
+S,"harga cabai hari ini berapa",unknown,unknown,biaya,0.2643
+S,"jadwal bus ke surabaya",unknown,unknown,unknown,0
+S,"cuaca besok gimana",unknown,unknown,lokasi,0.0667
+S,"cara daftar cpns",unknown,unknown,unknown,0
+S,dsfsdf,unknown,unknown,unknown,0
+S,"pinjam uang dong",unknown,unknown,unknown,0
+S,"resep nasi goreng",unknown,unknown,unknown,0
+S,"skor bola semalam",unknown,greeting,greeting,0.35
+F,halo,greeting,greeting,greeting,1
+F,"hai min",greeting,unknown,greeting,0.2
+F,"selamat pagi kak",greeting,greeting,greeting,1
+F,"Selamat siang admin dukcapil",greeting,greeting,greeting,1
+F,"sore min",greeting,unknown,greeting,0.5
+F,"assalamualaikum wr wb",greeting,greeting,greeting,0.8
+F,"selamat malam",greeting,greeting,greeting,1
+F,"terima kasih banyak ya",thanks,thanks,thanks,1
+F,"makasih min infonya",thanks,unknown,thanks,0.2
+F,"oke thx kak",thanks,unknown,thanks,0.2
+F,"terimakasih atas bantuannya",thanks,unknown,thanks,0.2
+F,"sampai jumpa",goodbye,goodbye,goodbye,1
+F,"oke bye",goodbye,unknown,goodbye,0.2
+F,"dadah min sampai ketemu lagi",goodbye,unknown,goodbye,0.5
+F,"siapa kamu",bot_identity,bot_identity,bot_identity,1
+F,"ini bot atau orang beneran?",bot_identity,unknown,bot_identity,0.2
+F,"kamu siapa sih",bot_identity,bot_identity,bot_identity,1
+F,"saya butuh bantuan",bantuan,bantuan,bantuan,0.8
+F,"tolong bantu saya min",bantuan,unknown,bantuan,0.2
+F,"bisa bantu saya ga?",bantuan,unknown,bantuan,0.2
+F,"cara buat ktp",ktp_info,ktp_info,ktp_info,1
+F,"syarat bikin ktp apa aja",ktp_info,ktp_elektronik,ktp_elektronik,0.8
+F,"Kak mau tanya syarat bikin KTP baru apa saja ya?",ktp_info,info_umum,info_umum,0.8
+F,"gimana cara bikin ktp",ktp_info,ktp_info,ktp_info,0.8
+F,"prosedur pembuatan ktp bagaimana?",ktp_info,ktp_info,ktp_info,0.6
+F,"mau buat e-ktp harus bawa apa",ktp_info,ktp_elektronik,ktp_elektronik,1
+F,"ktp saya hilang gimana",ktp_hilang,ktp_hilang,ktp_hilang,1
+F,"ktp hilang ngurusnya gimana",ktp_hilang,ktp_hilang,ktp_hilang,1
+F,"Selamat pagi min ktp anak saya hilang kemarin di pasar cara ngurusnya gimana ya?",ktp_hilang,ktp_hilang,ktp_hilang,1
+F,"kehilangan ktp harus lapor polisi dulu?",ktp_hilang,ktp_hilang,ktp_hilang,0.7
+F,"ktp ilang min",ktp_hilang,ktp_hilang,ktp_hilang,0.7
+F,"dompet saya dicopet ktp ikut hilang",ktp_hilang,ktp_hilang,ktp_hilang,1
+F,"ktp saya rusak bisa diganti?",ktp_rusak,ktp_rusak,ktp_rusak,1
+F,"ktp patah gimana gantinya",ktp_rusak,unknown,ktp_info,0.4
+F,"e-ktp sobek bisa cetak ulang ga",ktp_rusak,ktp_elektronik,ktp_elektronik,0.8
+F,"ktp rusak kena air",ktp_rusak,ktp_rusak,ktp_rusak,1
+F,"anak saya baru 17 tahun mau bikin ktp pertama kali",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,1
+F,"buat ktp pertama syaratnya apa",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.8
+F,"umur 17 tahun sudah bisa rekam ktp?",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.6
+F,"pemula ktp perekaman pertama dimana",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.8
+F,"saya pindah rumah ktp harus diganti?",ktp_pindah,ktp_pindah,ktp_pindah,0.8
+F,"ganti alamat ktp caranya",ktp_pindah,ktp_pindah,ktp_pindah,0.8
+F,"ktp pindah alamat ke ponorogo",ktp_pindah,ktp_pindah,ktp_pindah,1
+F,"pindah domisili dari madiun ke ponorogo urus ktpnya gimana",ktp_pindah,unknown,ktp_pindah,0.2
+F,"mau ubah data ktp status sudah menikah",ktp_update_data,ktp_update_data,ktp_update_data,0.8
+F,"update data ktp pekerjaan",ktp_update_data,ktp_update_data,ktp_update_data,1
+F,"salah nama di ktp gimana benerinnya",ktp_update_data,unknown,ktp_info,0.4
+F,"perbarui data e-ktp",ktp_update_data,ktp_update_data,ktp_update_data,0.8
+F,"masa berlaku ktp sampai kapan",ktp_masa_berlaku,ktp_masa_berlaku,ktp_masa_berlaku,1
+F,"ktp saya expired apa harus perpanjang?",ktp_masa_berlaku,ktp_elektronik,ktp_elektronik,0.8
+F,"e-ktp berlaku seumur hidup kah",ktp_masa_berlaku,ktp_masa_berlaku,ktp_masa_berlaku,0.8
+F,"apa itu e-ktp",ktp_elektronik,ktp_elektronik,ktp_elektronik,1
+F,"bedanya ktp elektronik sama ktp biasa apa",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.8
+F,"ktp elektronik itu apa sih",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.8
+F,"cara buat kartu keluarga",kk_info,kk_info,kk_info,1
+F,"bikin kk baru syaratnya apa",kk_info,unknown,kk_info,0.4
+F,"gimana cara urus kartu keluarga",kk_info,kk_info,kk_info,0.85
+F,"mau buat kk setelah menikah",kk_info,kk_info,kk_info,0.55
+F,"prosedur pembuatan kk",kk_info,unknown,kk_hilang,0.3
+F,"tambah anggota keluarga di kk",kk_tambah_anggota,kk_tambah_anggota,kk_tambah_anggota,1
+F,"anak baru lahir mau dimasukkan ke kk",kk_tambah_anggota,unknown,akta_bayi_baru_lahir,0.3
+F,"cara tambah nama di kartu keluarga",kk_tambah_anggota,kk_info,kk_info,0.85
+F,"masukkan istri ke kk saya",kk_tambah_anggota,unknown,kk_hilang,0.3
+F,"bapak saya meninggal namanya dihapus dari kk gimana",kk_kurang_anggota,unknown,kk_hilang,0.3
+F,"kurangi anggota kk",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,1
+F,"hapus anggota keluarga yang sudah pindah",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,0.6
+F,"kk hilang",kk_hilang,kk_hilang,kk_hilang,1
+F,"kartu keluarga saya hilang waktu banjir",kk_hilang,kk_hilang,kk_hilang,0.7
+F,"kk ilang ngurusnya gmn",kk_hilang,kk_hilang,kk_hilang,0.7
+F,"kehilangan kartu keluarga apa syaratnya",kk_hilang,kk_info,kk_info,0.7
+F,"kk saya rusak",kk_rusak,kk_rusak,kk_rusak,1
+F,"kartu keluarga sobek bisa dicetak ulang?",kk_rusak,kk_info,kk_info,0.7
+F,"kk robek dan basah",kk_rusak,unknown,kk_hilang,0.3
+F,"saya mau pisah kk dari orang tua",kk_pisah,kk_pisah,kk_pisah,1
+F,"pisah kk setelah menikah",kk_pisah,kk_pisah,kk_pisah,1
+F,"mau bikin kk sendiri terpisah",kk_pisah,kk_pisah,kk_pisah,0.7
+F,"cara buat akta kelahiran",akta_kelahiran,akta_kelahiran,akta_kelahiran,1
+F,"bikin akte lahir syaratnya apa aja",akta_kelahiran,unknown,akta_kelahiran,0.4
+F,"syarat akta kelahiran anak",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.7
+F,"urus akta kelahiran di mana",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.7
+F,"prosedur pembuatan akta lahir",akta_kelahiran,unknown,akta_bayi_baru_lahir,0.3
+F,"akta terlambat",akta_terlambat,akta_terlambat,akta_terlambat,1
+F,"akta kelahiran anak terlambat 2 tahun bisa?",akta_terlambat,akta_terlambat,akta_terlambat,1
+F,"telat bikin akta lahir gimana",akta_terlambat,unknown,akta_bayi_baru_lahir,0.3
+F,"anak saya sudah 5 tahun belum punya akta",akta_terlambat,unknown,akta_nikah,0.3
+F,"akta kelahiran hilang",akta_hilang,akta_hilang,akta_hilang,1
+F,"akte lahir saya ilang mau cetak lagi",akta_hilang,unknown,akta_kelahiran,0.4
+F,"kehilangan akta kelahiran gimana",akta_hilang,akta_hilang,akta_hilang,0.8
+F,"akta bayi baru lahir",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,1
+F,"bayi saya baru lahir kemarin urus aktanya gimana",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,0.85
+F,"bayi lahir di rumah sakit akta langsung jadi?",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,0.85
+F,"cara buat akta kematian",akta_kematian,akta_kematian,akta_kematian,1
+F,"nenek meninggal mau urus akta kematian",akta_kematian,akta_kematian,akta_kematian,0.7
+F,"syarat surat kematian apa saja",akta_kematian,info_umum,info_umum,0.8
+F,"akte meninggal ngurusnya dimana",akta_kematian,unknown,akta_kematian,0.4
+F,"akta perkawinan",akta_nikah,akta_nikah,akta_nikah,1
+F,"cara buat akta nikah",akta_nikah,akta_kelahiran,akta_kelahiran,0.85
+F,"menikah non muslim catat akta perkawinan dimana",akta_nikah,akta_nikah,akta_nikah,1
+F,"akta perceraian",akta_cerai,akta_cerai,akta_cerai,1
+F,"urus akta cerai syaratnya",akta_cerai,akta_cerai,akta_cerai,0.7
+F,"sudah bercerai bagaimana mencatatkannya",akta_cerai,unknown,akta_cerai,0.2
+F,"jam buka",jam_operasional,jam_operasional,jam_operasional,1
+F,"jam buka dukcapil hari sabtu",jam_operasional,jam_operasional,jam_operasional,1
+F,"dukcapil buka jam berapa ya",jam_operasional,jam_operasional,jam_operasional,1
+F,"jam kerja kantor dukcapil",jam_operasional,lokasi,lokasi,0.7
+F,"kapan buka min hari ini",jam_operasional,jam_operasional,jam_operasional,0.7
+F,"jam operasional pelayanan",jam_operasional,jam_operasional,jam_operasional,0.7
+F,"alamat dukcapil",lokasi,lokasi,lokasi,1
+F,"alamat dukcapil dimana",lokasi,lokasi,lokasi,0.8
+F,"kantor dukcapil ponorogo di mana ya",lokasi,lokasi,lokasi,0.7
+F,"lokasi kantornya dimana min",lokasi,unknown,lokasi,0.2
+F,"dukcapil ponorogo letaknya di jalan apa",lokasi,unknown,lokasi,0.3
+F,"nomor telepon",kontak,kontak,kontak,1
+F,"nomor telepon dukcapil berapa",kontak,kontak,kontak,0.8
+F,"bisa hubungi via email?",kontak,unknown,kontak,0.2
+F,"kontak admin yang bisa dihubungi",kontak,unknown,kontak,0.2
+F,"berapa biaya",biaya,biaya,biaya,1
+F,"berapa biaya bikin kk",biaya,biaya,biaya,0.8
+F,"buat ktp bayar ga?",biaya,ktp_info,ktp_info,0.8
+F,"apakah gratis urus akta",biaya,unknown,akta_nikah,0.3
+F,"ada tarifnya ga min",biaya,unknown,unknown,0
+F,"syarat umum",persyaratan_umum,persyaratan_umum,persyaratan_umum,1
+F,"persyaratan apa saja yang harus dibawa",persyaratan_umum,info_umum,info_umum,0.8
+F,"dokumen apa yang perlu disiapkan",persyaratan_umum,unknown,persyaratan_umum,0.4
+F,"cek status",cek_status,cek_status,cek_status,1
+F,"ktp saya sudah jadi belum",cek_status,unknown,cek_status,0.4
+F,"cek status permohonan kk",cek_status,cek_status,cek_status,1
+F,"kapan jadi akta saya",cek_status,unknown,cek_status,0.4
+F,"tracking pengajuan saya",cek_status,unknown,cek_status,0.2
+F,"layanan online",layanan_online,layanan_online,layanan_online,1
+F,"bisa urus secara online ga",layanan_online,unknown,layanan_online,0.5
+F,"ada aplikasi daring untuk dukcapil?",layanan_online,unknown,lokasi,0.3
+F,"booking antrian lewat website",layanan_online,unknown,layanan_online,0.2
+F,"apa saja layanan",info_umum,info_umum,info_umum,1
+F,"layanan apa saja yang ada di dukcapil",info_umum,info_umum,info_umum,1
+F,"jenis pelayanan dukcapil apa aja",info_umum,unknown,info_umum,0.4
+F,"berapa lama",waktu_proses,waktu_proses,waktu_proses,1
+F,"berapa lama proses buat ktp",waktu_proses,waktu_proses,waktu_proses,1
+F,"estimasi waktu jadi kk berapa hari",waktu_proses,waktu_proses,waktu_proses,0.7
+F,"lama proses akta kelahiran",waktu_proses,akta_kelahiran,akta_kelahiran,0.7
+F,komplain,keluhan,keluhan,keluhan,1
+F,"saya mau komplain pelayanannya lambat",keluhan,keluhan,keluhan,0.8
+F,"mau lapor petugas tidak ramah",keluhan,unknown,keluhan,0.2
+F,"pengaduan pelayanan",keluhan,unknown,info_umum,0.2
+F,"ada saran untuk dukcapil",keluhan,unknown,lokasi,0.3
+F,"harga cabai hari ini berapa",unknown,unknown,biaya,0.5
+F,"jadwal bus ke surabaya",unknown,unknown,unknown,0
+F,"cuaca besok gimana",unknown,unknown,unknown,0
+F,"cara daftar cpns",unknown,unknown,ktp_info,0.2
+F,dsfsdf,unknown,unknown,unknown,0
+F,"pinjam uang dong",unknown,unknown,unknown,0
+F,"resep nasi goreng",unknown,unknown,unknown,0
+F,"skor bola semalam",unknown,unknown,unknown,0
+N+S,halo,greeting,greeting,greeting,1
+N+S,"hai min",greeting,unknown,greeting,0.08
+N+S,"selamat pagi kak",greeting,greeting,greeting,1
+N+S,"Selamat siang admin dukcapil",greeting,greeting,greeting,1
+N+S,"sore min",greeting,greeting,greeting,0.35
+N+S,"assalamualaikum wr wb",greeting,greeting,greeting,1
+N+S,"selamat malam",greeting,greeting,greeting,1
+N+S,"terima kasih banyak ya",thanks,thanks,thanks,1
+N+S,"makasih min infonya",thanks,thanks,thanks,1
+N+S,"oke thx kak",thanks,thanks,thanks,1
+N+S,"terimakasih atas bantuannya",thanks,thanks,thanks,1
+N+S,"sampai jumpa",goodbye,goodbye,goodbye,1
+N+S,"oke bye",goodbye,unknown,goodbye,0.08
+N+S,"dadah min sampai ketemu lagi",goodbye,unknown,goodbye,0.23
+N+S,"siapa kamu",bot_identity,bot_identity,bot_identity,1
+N+S,"ini bot atau orang beneran?",bot_identity,unknown,bot_identity,0.08
+N+S,"kamu siapa sih",bot_identity,bot_identity,bot_identity,0.38
+N+S,"saya butuh bantuan",bantuan,bantuan,bantuan,1
+N+S,"tolong bantu saya min",bantuan,bantuan,bantuan,0.39
+N+S,"bisa bantu saya ga?",bantuan,bantuan,bantuan,0.31
+N+S,"cara buat ktp",ktp_info,ktp_info,ktp_info,1
+N+S,"syarat bikin ktp apa aja",ktp_info,ktp_info,ktp_info,0.4667
+N+S,"Kak mau tanya syarat bikin KTP baru apa saja ya?",ktp_info,unknown,info_umum,0.28
+N+S,"gimana cara bikin ktp",ktp_info,ktp_info,ktp_info,1
+N+S,"prosedur pembuatan ktp bagaimana?",ktp_info,ktp_info,ktp_info,0.4667
+N+S,"mau buat e-ktp harus bawa apa",ktp_info,ktp_elektronik,ktp_elektronik,0.4
+N+S,"ktp saya hilang gimana",ktp_hilang,unknown,ktp_info,0.1667
+N+S,"ktp hilang ngurusnya gimana",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+S,"Selamat pagi min ktp anak saya hilang kemarin di pasar cara ngurusnya gimana ya?",ktp_hilang,unknown,unknown,0
+N+S,"kehilangan ktp harus lapor polisi dulu?",ktp_hilang,unknown,ktp_info,0.1667
+N+S,"ktp ilang min",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+S,"dompet saya dicopet ktp ikut hilang",ktp_hilang,unknown,ktp_info,0.1667
+N+S,"ktp saya rusak bisa diganti?",ktp_rusak,unknown,ktp_info,0.1667
+N+S,"ktp patah gimana gantinya",ktp_rusak,unknown,ktp_info,0.1667
+N+S,"e-ktp sobek bisa cetak ulang ga",ktp_rusak,unknown,ktp_elektronik,0.3
+N+S,"ktp rusak kena air",ktp_rusak,ktp_rusak,ktp_rusak,1
+N+S,"anak saya baru 17 tahun mau bikin ktp pertama kali",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,1
+N+S,"buat ktp pertama syaratnya apa",ktp_pertama_kali,ktp_info,ktp_info,0.4667
+N+S,"umur 17 tahun sudah bisa rekam ktp?",ktp_pertama_kali,unknown,ktp_pertama_kali,0.26
+N+S,"pemula ktp perekaman pertama dimana",ktp_pertama_kali,unknown,ktp_info,0.1667
+N+S,"saya pindah rumah ktp harus diganti?",ktp_pindah,unknown,ktp_info,0.1667
+N+S,"ganti alamat ktp caranya",ktp_pindah,unknown,ktp_pindah,0.3
+N+S,"ktp pindah alamat ke ponorogo",ktp_pindah,ktp_pindah,ktp_pindah,1
+N+S,"pindah domisili dari madiun ke ponorogo urus ktpnya gimana",ktp_pindah,unknown,unknown,0
+N+S,"mau ubah data ktp status sudah menikah",ktp_update_data,unknown,ktp_update_data,0.3
+N+S,"update data ktp pekerjaan",ktp_update_data,ktp_update_data,ktp_update_data,0.9
+N+S,"salah nama di ktp gimana benerinnya",ktp_update_data,unknown,ktp_info,0.1667
+N+S,"perbarui data e-ktp",ktp_update_data,unknown,ktp_elektronik,0.3
+N+S,"masa berlaku ktp sampai kapan",ktp_masa_berlaku,ktp_masa_berlaku,ktp_masa_berlaku,1
+N+S,"ktp saya expired apa harus perpanjang?",ktp_masa_berlaku,unknown,ktp_info,0.1667
+N+S,"e-ktp berlaku seumur hidup kah",ktp_masa_berlaku,unknown,ktp_elektronik,0.3
+N+S,"apa itu e-ktp",ktp_elektronik,ktp_elektronik,ktp_elektronik,1
+N+S,"bedanya ktp elektronik sama ktp biasa apa",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.4
+N+S,"ktp elektronik itu apa sih",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.5
+N+S,"cara buat kartu keluarga",kk_info,kk_info,kk_info,1
+N+S,"bikin kk baru syaratnya apa",kk_info,kk_info,kk_info,0.52
+N+S,"gimana cara urus kartu keluarga",kk_info,kk_info,kk_info,0.36
+N+S,"mau buat kk setelah menikah",kk_info,kk_info,kk_info,0.52
+N+S,"prosedur pembuatan kk",kk_info,kk_info,kk_info,0.52
+N+S,"tambah anggota keluarga di kk",kk_tambah_anggota,kk_tambah_anggota,kk_tambah_anggota,1
+N+S,"anak baru lahir mau dimasukkan ke kk",kk_tambah_anggota,unknown,kk_info,0.26
+N+S,"cara tambah nama di kartu keluarga",kk_tambah_anggota,kk_info,kk_info,0.36
+N+S,"masukkan istri ke kk saya",kk_tambah_anggota,unknown,kk_info,0.26
+N+S,"bapak saya meninggal namanya dihapus dari kk gimana",kk_kurang_anggota,unknown,lokasi,0.1333
+N+S,"kurangi anggota kk",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,1
+N+S,"hapus anggota keluarga yang sudah pindah",kk_kurang_anggota,unknown,kk_kurang_anggota,0.2
+N+S,"kk hilang",kk_hilang,kk_hilang,kk_hilang,1
+N+S,"kartu keluarga saya hilang waktu banjir",kk_hilang,unknown,kk_info,0.26
+N+S,"kk ilang ngurusnya gmn",kk_hilang,kk_hilang,kk_hilang,1
+N+S,"kehilangan kartu keluarga apa syaratnya",kk_hilang,kk_hilang,kk_hilang,0.4
+N+S,"kk saya rusak",kk_rusak,unknown,kk_info,0.26
+N+S,"kartu keluarga sobek bisa dicetak ulang?",kk_rusak,unknown,kk_info,0.26
+N+S,"kk robek dan basah",kk_rusak,unknown,kk_info,0.26
+N+S,"saya mau pisah kk dari orang tua",kk_pisah,unknown,kk_info,0.26
+N+S,"pisah kk setelah menikah",kk_pisah,kk_pisah,kk_pisah,1
+N+S,"mau bikin kk sendiri terpisah",kk_pisah,kk_info,kk_info,0.52
+N+S,"cara buat akta kelahiran",akta_kelahiran,akta_kelahiran,akta_kelahiran,1
+N+S,"bikin akte lahir syaratnya apa aja",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.625
+N+S,"syarat akta kelahiran anak",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.35
+N+S,"urus akta kelahiran di mana",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.35
+N+S,"prosedur pembuatan akta lahir",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.625
+N+S,"akta terlambat",akta_terlambat,akta_terlambat,akta_terlambat,1
+N+S,"akta kelahiran anak terlambat 2 tahun bisa?",akta_terlambat,akta_kelahiran,akta_kelahiran,0.35
+N+S,"telat bikin akta lahir gimana",akta_terlambat,akta_kelahiran,akta_kelahiran,0.625
+N+S,"anak saya sudah 5 tahun belum punya akta",akta_terlambat,unknown,unknown,0
+N+S,"akta kelahiran hilang",akta_hilang,akta_hilang,akta_hilang,1
+N+S,"akte lahir saya ilang mau cetak lagi",akta_hilang,akta_kelahiran,akta_kelahiran,0.35
+N+S,"kehilangan akta kelahiran gimana",akta_hilang,akta_hilang,akta_hilang,0.4
+N+S,"akta bayi baru lahir",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,1
+N+S,"bayi saya baru lahir kemarin urus aktanya gimana",akta_bayi_baru_lahir,unknown,lokasi,0.1333
+N+S,"bayi lahir di rumah sakit akta langsung jadi?",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,0.325
+N+S,"cara buat akta kematian",akta_kematian,akta_kematian,akta_kematian,1
+N+S,"nenek meninggal mau urus akta kematian",akta_kematian,unknown,akta_kematian,0.25
+N+S,"syarat surat kematian apa saja",akta_kematian,persyaratan_umum,persyaratan_umum,0.31
+N+S,"akte meninggal ngurusnya dimana",akta_kematian,unknown,akta_kematian,0.175
+N+S,"akta perkawinan",akta_nikah,akta_nikah,akta_nikah,1
+N+S,"cara buat akta nikah",akta_nikah,akta_nikah,akta_nikah,0.35
+N+S,"menikah non muslim catat akta perkawinan dimana",akta_nikah,unknown,lokasi,0.1333
+N+S,"akta perceraian",akta_cerai,akta_cerai,akta_cerai,1
+N+S,"urus akta cerai syaratnya",akta_cerai,akta_cerai,akta_cerai,1
+N+S,"sudah bercerai bagaimana mencatatkannya",akta_cerai,unknown,akta_cerai,0.25
+N+S,"jam buka",jam_operasional,jam_operasional,jam_operasional,1
+N+S,"jam buka dukcapil hari sabtu",jam_operasional,unknown,unknown,0
+N+S,"dukcapil buka jam berapa ya",jam_operasional,unknown,biaya,0.2071
+N+S,"jam kerja kantor dukcapil",jam_operasional,unknown,lokasi,0.2167
+N+S,"kapan buka min hari ini",jam_operasional,unknown,jam_operasional,0.2167
+N+S,"jam operasional pelayanan",jam_operasional,unknown,info_umum,0.26
+N+S,"alamat dukcapil",lokasi,lokasi,lokasi,1
+N+S,"alamat dukcapil dimana",lokasi,lokasi,lokasi,1
+N+S,"kantor dukcapil ponorogo di mana ya",lokasi,lokasi,lokasi,0.35
+N+S,"lokasi kantornya dimana min",lokasi,unknown,lokasi,0.2
+N+S,"dukcapil ponorogo letaknya di jalan apa",lokasi,unknown,unknown,0
+N+S,"nomor telepon",kontak,kontak,kontak,1
+N+S,"nomor telepon dukcapil berapa",kontak,kontak,kontak,1
+N+S,"bisa hubungi via email?",kontak,unknown,kontak,0.1333
+N+S,"kontak admin yang bisa dihubungi",kontak,unknown,kontak,0.1333
+N+S,"berapa biaya",biaya,biaya,biaya,1
+N+S,"berapa biaya bikin kk",biaya,biaya,biaya,1
+N+S,"buat ktp bayar ga?",biaya,ktp_info,ktp_info,0.4667
+N+S,"apakah gratis urus akta",biaya,unknown,biaya,0.0571
+N+S,"ada tarifnya ga min",biaya,unknown,biaya,0.0571
+N+S,"syarat umum",persyaratan_umum,persyaratan_umum,persyaratan_umum,1
+N+S,"persyaratan apa saja yang harus dibawa",persyaratan_umum,persyaratan_umum,persyaratan_umum,0.31
+N+S,"dokumen apa yang perlu disiapkan",persyaratan_umum,unknown,persyaratan_umum,0.08
+N+S,"cek status",cek_status,cek_status,cek_status,1
+N+S,"ktp saya sudah jadi belum",cek_status,unknown,ktp_info,0.1667
+N+S,"cek status permohonan kk",cek_status,cek_status,cek_status,1
+N+S,"kapan jadi akta saya",cek_status,unknown,cek_status,0.0667
+N+S,"tracking pengajuan saya",cek_status,unknown,cek_status,0.0667
+N+S,"layanan online",layanan_online,layanan_online,layanan_online,1
+N+S,"bisa urus secara online ga",layanan_online,unknown,layanan_online,0.2167
+N+S,"ada aplikasi daring untuk dukcapil?",layanan_online,unknown,layanan_online,0.1333
+N+S,"booking antrian lewat website",layanan_online,unknown,layanan_online,0.1333
+N+S,"apa saja layanan",info_umum,info_umum,info_umum,1
+N+S,"layanan apa saja yang ada di dukcapil",info_umum,info_umum,info_umum,0.54
+N+S,"jenis pelayanan dukcapil apa aja",info_umum,info_umum,info_umum,0.62
+N+S,"berapa lama",waktu_proses,waktu_proses,waktu_proses,1
+N+S,"berapa lama proses buat ktp",waktu_proses,waktu_proses,waktu_proses,1
+N+S,"estimasi waktu jadi kk berapa hari",waktu_proses,unknown,kk_info,0.26
+N+S,"lama proses akta kelahiran",waktu_proses,akta_kelahiran,akta_kelahiran,0.35
+N+S,komplain,keluhan,keluhan,keluhan,1
+N+S,"saya mau komplain pelayanannya lambat",keluhan,unknown,info_umum,0.26
+N+S,"mau lapor petugas tidak ramah",keluhan,unknown,unknown,0
+N+S,"pengaduan pelayanan",keluhan,unknown,info_umum,0.26
+N+S,"ada saran untuk dukcapil",keluhan,unknown,keluhan,0.0667
+N+S,"harga cabai hari ini berapa",unknown,unknown,biaya,0.2643
+N+S,"jadwal bus ke surabaya",unknown,unknown,unknown,0
+N+S,"cuaca besok gimana",unknown,unknown,lokasi,0.1333
+N+S,"cara daftar cpns",unknown,unknown,unknown,0
+N+S,dsfsdf,unknown,unknown,unknown,0
+N+S,"pinjam uang dong",unknown,unknown,unknown,0
+N+S,"resep nasi goreng",unknown,unknown,unknown,0
+N+S,"skor bola semalam",unknown,greeting,greeting,0.35
+N+F,halo,greeting,greeting,greeting,1
+N+F,"hai min",greeting,unknown,greeting,0.2
+N+F,"selamat pagi kak",greeting,greeting,greeting,1
+N+F,"Selamat siang admin dukcapil",greeting,greeting,greeting,1
+N+F,"sore min",greeting,unknown,greeting,0.5
+N+F,"assalamualaikum wr wb",greeting,greeting,greeting,0.8
+N+F,"selamat malam",greeting,greeting,greeting,1
+N+F,"terima kasih banyak ya",thanks,thanks,thanks,1
+N+F,"makasih min infonya",thanks,thanks,thanks,1
+N+F,"oke thx kak",thanks,thanks,thanks,1
+N+F,"terimakasih atas bantuannya",thanks,thanks,thanks,1
+N+F,"sampai jumpa",goodbye,goodbye,goodbye,1
+N+F,"oke bye",goodbye,unknown,goodbye,0.2
+N+F,"dadah min sampai ketemu lagi",goodbye,unknown,goodbye,0.5
+N+F,"siapa kamu",bot_identity,bot_identity,bot_identity,1
+N+F,"ini bot atau orang beneran?",bot_identity,unknown,bot_identity,0.2
+N+F,"kamu siapa sih",bot_identity,bot_identity,bot_identity,1
+N+F,"saya butuh bantuan",bantuan,bantuan,bantuan,0.8
+N+F,"tolong bantu saya min",bantuan,unknown,bantuan,0.2
+N+F,"bisa bantu saya ga?",bantuan,unknown,bantuan,0.2
+N+F,"cara buat ktp",ktp_info,ktp_info,ktp_info,1
+N+F,"syarat bikin ktp apa aja",ktp_info,ktp_info,ktp_info,0.8
+N+F,"Kak mau tanya syarat bikin KTP baru apa saja ya?",ktp_info,ktp_info,ktp_info,0.8
+N+F,"gimana cara bikin ktp",ktp_info,ktp_info,ktp_info,1
+N+F,"prosedur pembuatan ktp bagaimana?",ktp_info,ktp_info,ktp_info,0.6
+N+F,"mau buat e-ktp harus bawa apa",ktp_info,ktp_elektronik,ktp_elektronik,0.8
+N+F,"ktp saya hilang gimana",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+F,"ktp hilang ngurusnya gimana",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+F,"Selamat pagi min ktp anak saya hilang kemarin di pasar cara ngurusnya gimana ya?",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+F,"kehilangan ktp harus lapor polisi dulu?",ktp_hilang,ktp_hilang,ktp_hilang,0.7
+N+F,"ktp ilang min",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+F,"dompet saya dicopet ktp ikut hilang",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+F,"ktp saya rusak bisa diganti?",ktp_rusak,ktp_rusak,ktp_rusak,1
+N+F,"ktp patah gimana gantinya",ktp_rusak,unknown,ktp_info,0.4
+N+F,"e-ktp sobek bisa cetak ulang ga",ktp_rusak,unknown,ktp_elektronik,0.5
+N+F,"ktp rusak kena air",ktp_rusak,ktp_rusak,ktp_rusak,1
+N+F,"anak saya baru 17 tahun mau bikin ktp pertama kali",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,1
+N+F,"buat ktp pertama syaratnya apa",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.8
+N+F,"umur 17 tahun sudah bisa rekam ktp?",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.6
+N+F,"pemula ktp perekaman pertama dimana",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.8
+N+F,"saya pindah rumah ktp harus diganti?",ktp_pindah,ktp_pindah,ktp_pindah,0.8
+N+F,"ganti alamat ktp caranya",ktp_pindah,ktp_pindah,ktp_pindah,0.8
+N+F,"ktp pindah alamat ke ponorogo",ktp_pindah,ktp_pindah,ktp_pindah,1
+N+F,"pindah domisili dari madiun ke ponorogo urus ktpnya gimana",ktp_pindah,unknown,ktp_pindah,0.2
+N+F,"mau ubah data ktp status sudah menikah",ktp_update_data,ktp_update_data,ktp_update_data,0.8
+N+F,"update data ktp pekerjaan",ktp_update_data,ktp_update_data,ktp_update_data,1
+N+F,"salah nama di ktp gimana benerinnya",ktp_update_data,unknown,ktp_info,0.4
+N+F,"perbarui data e-ktp",ktp_update_data,unknown,ktp_elektronik,0.5
+N+F,"masa berlaku ktp sampai kapan",ktp_masa_berlaku,ktp_masa_berlaku,ktp_masa_berlaku,1
+N+F,"ktp saya expired apa harus perpanjang?",ktp_masa_berlaku,ktp_elektronik,ktp_elektronik,0.7
+N+F,"e-ktp berlaku seumur hidup kah",ktp_masa_berlaku,unknown,ktp_elektronik,0.5
+N+F,"apa itu e-ktp",ktp_elektronik,ktp_elektronik,ktp_elektronik,1
+N+F,"bedanya ktp elektronik sama ktp biasa apa",ktp_elektronik,ktp_elektronik,ktp_elektronik,1
+N+F,"ktp elektronik itu apa sih",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.8
+N+F,"cara buat kartu keluarga",kk_info,kk_info,kk_info,1
+N+F,"bikin kk baru syaratnya apa",kk_info,kk_info,kk_info,0.8
+N+F,"gimana cara urus kartu keluarga",kk_info,kk_info,kk_info,0.6
+N+F,"mau buat kk setelah menikah",kk_info,kk_info,kk_info,0.8
+N+F,"prosedur pembuatan kk",kk_info,unknown,kk_info,0.4
+N+F,"tambah anggota keluarga di kk",kk_tambah_anggota,kk_tambah_anggota,kk_tambah_anggota,1
+N+F,"anak baru lahir mau dimasukkan ke kk",kk_tambah_anggota,unknown,kk_info,0.4
+N+F,"cara tambah nama di kartu keluarga",kk_tambah_anggota,kk_tambah_anggota,kk_tambah_anggota,0.6
+N+F,"masukkan istri ke kk saya",kk_tambah_anggota,unknown,kk_info,0.4
+N+F,"bapak saya meninggal namanya dihapus dari kk gimana",kk_kurang_anggota,unknown,kk_info,0.4
+N+F,"kurangi anggota kk",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,1
+N+F,"hapus anggota keluarga yang sudah pindah",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,0.6
+N+F,"kk hilang",kk_hilang,kk_hilang,kk_hilang,1
+N+F,"kartu keluarga saya hilang waktu banjir",kk_hilang,kk_hilang,kk_hilang,1
+N+F,"kk ilang ngurusnya gmn",kk_hilang,kk_hilang,kk_hilang,1
+N+F,"kehilangan kartu keluarga apa syaratnya",kk_hilang,kk_hilang,kk_hilang,0.7
+N+F,"kk saya rusak",kk_rusak,kk_rusak,kk_rusak,1
+N+F,"kartu keluarga sobek bisa dicetak ulang?",kk_rusak,kk_rusak,kk_rusak,0.7
+N+F,"kk robek dan basah",kk_rusak,unknown,kk_info,0.4
+N+F,"saya mau pisah kk dari orang tua",kk_pisah,kk_pisah,kk_pisah,1
+N+F,"pisah kk setelah menikah",kk_pisah,kk_pisah,kk_pisah,1
+N+F,"mau bikin kk sendiri terpisah",kk_pisah,kk_info,kk_info,0.8
+N+F,"cara buat akta kelahiran",akta_kelahiran,akta_kelahiran,akta_kelahiran,1
+N+F,"bikin akte lahir syaratnya apa aja",akta_kelahiran,info_umum,info_umum,0.8
+N+F,"syarat akta kelahiran anak",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.7
+N+F,"urus akta kelahiran di mana",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.7
+N+F,"prosedur pembuatan akta lahir",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.55
+N+F,"akta terlambat",akta_terlambat,akta_terlambat,akta_terlambat,1
+N+F,"akta kelahiran anak terlambat 2 tahun bisa?",akta_terlambat,akta_terlambat,akta_terlambat,1
+N+F,"telat bikin akta lahir gimana",akta_terlambat,akta_terlambat,akta_terlambat,0.7
+N+F,"anak saya sudah 5 tahun belum punya akta",akta_terlambat,unknown,akta_nikah,0.3
+N+F,"akta kelahiran hilang",akta_hilang,akta_hilang,akta_hilang,1
+N+F,"akte lahir saya ilang mau cetak lagi",akta_hilang,akta_hilang,akta_hilang,0.8
+N+F,"kehilangan akta kelahiran gimana",akta_hilang,akta_hilang,akta_hilang,0.8
+N+F,"akta bayi baru lahir",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,1
+N+F,"bayi saya baru lahir kemarin urus aktanya gimana",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,0.85
+N+F,"bayi lahir di rumah sakit akta langsung jadi?",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,0.85
+N+F,"cara buat akta kematian",akta_kematian,akta_kematian,akta_kematian,1
+N+F,"nenek meninggal mau urus akta kematian",akta_kematian,akta_kematian,akta_kematian,0.7
+N+F,"syarat surat kematian apa saja",akta_kematian,info_umum,info_umum,0.8
+N+F,"akte meninggal ngurusnya dimana",akta_kematian,akta_kematian,akta_kematian,0.55
+N+F,"akta perkawinan",akta_nikah,akta_nikah,akta_nikah,1
+N+F,"cara buat akta nikah",akta_nikah,akta_kelahiran,akta_kelahiran,0.85
+N+F,"menikah non muslim catat akta perkawinan dimana",akta_nikah,akta_nikah,akta_nikah,1
+N+F,"akta perceraian",akta_cerai,akta_cerai,akta_cerai,1
+N+F,"urus akta cerai syaratnya",akta_cerai,akta_cerai,akta_cerai,0.7
+N+F,"sudah bercerai bagaimana mencatatkannya",akta_cerai,unknown,akta_cerai,0.2
+N+F,"jam buka",jam_operasional,jam_operasional,jam_operasional,1
+N+F,"jam buka dukcapil hari sabtu",jam_operasional,jam_operasional,jam_operasional,1
+N+F,"dukcapil buka jam berapa ya",jam_operasional,jam_operasional,jam_operasional,1
+N+F,"jam kerja kantor dukcapil",jam_operasional,lokasi,lokasi,0.7
+N+F,"kapan buka min hari ini",jam_operasional,jam_operasional,jam_operasional,0.7
+N+F,"jam operasional pelayanan",jam_operasional,jam_operasional,jam_operasional,0.7
+N+F,"alamat dukcapil",lokasi,lokasi,lokasi,1
+N+F,"alamat dukcapil dimana",lokasi,lokasi,lokasi,0.8
+N+F,"kantor dukcapil ponorogo di mana ya",lokasi,lokasi,lokasi,0.7
+N+F,"lokasi kantornya dimana min",lokasi,unknown,lokasi,0.2
+N+F,"dukcapil ponorogo letaknya di jalan apa",lokasi,unknown,ktp_elektronik,0.3
+N+F,"nomor telepon",kontak,kontak,kontak,1
+N+F,"nomor telepon dukcapil berapa",kontak,kontak,kontak,0.8
+N+F,"bisa hubungi via email?",kontak,unknown,kontak,0.2
+N+F,"kontak admin yang bisa dihubungi",kontak,unknown,kontak,0.2
+N+F,"berapa biaya",biaya,biaya,biaya,1
+N+F,"berapa biaya bikin kk",biaya,kk_info,kk_info,0.8
+N+F,"buat ktp bayar ga?",biaya,ktp_info,ktp_info,0.8
+N+F,"apakah gratis urus akta",biaya,unknown,akta_nikah,0.3
+N+F,"ada tarifnya ga min",biaya,unknown,unknown,0
+N+F,"syarat umum",persyaratan_umum,persyaratan_umum,persyaratan_umum,1
+N+F,"persyaratan apa saja yang harus dibawa",persyaratan_umum,info_umum,info_umum,0.8
+N+F,"dokumen apa yang perlu disiapkan",persyaratan_umum,unknown,persyaratan_umum,0.4
+N+F,"cek status",cek_status,cek_status,cek_status,1
+N+F,"ktp saya sudah jadi belum",cek_status,unknown,cek_status,0.4
+N+F,"cek status permohonan kk",cek_status,cek_status,cek_status,1
+N+F,"kapan jadi akta saya",cek_status,unknown,cek_status,0.4
+N+F,"tracking pengajuan saya",cek_status,unknown,cek_status,0.2
+N+F,"layanan online",layanan_online,layanan_online,layanan_online,1
+N+F,"bisa urus secara online ga",layanan_online,unknown,layanan_online,0.5
+N+F,"ada aplikasi daring untuk dukcapil?",layanan_online,unknown,lokasi,0.3
+N+F,"booking antrian lewat website",layanan_online,unknown,layanan_online,0.2
+N+F,"apa saja layanan",info_umum,info_umum,info_umum,1
+N+F,"layanan apa saja yang ada di dukcapil",info_umum,info_umum,info_umum,1
+N+F,"jenis pelayanan dukcapil apa aja",info_umum,info_umum,info_umum,0.8
+N+F,"berapa lama",waktu_proses,waktu_proses,waktu_proses,1
+N+F,"berapa lama proses buat ktp",waktu_proses,waktu_proses,waktu_proses,1
+N+F,"estimasi waktu jadi kk berapa hari",waktu_proses,waktu_proses,waktu_proses,0.7
+N+F,"lama proses akta kelahiran",waktu_proses,akta_kelahiran,akta_kelahiran,0.7
+N+F,komplain,keluhan,keluhan,keluhan,1
+N+F,"saya mau komplain pelayanannya lambat",keluhan,keluhan,keluhan,0.8
+N+F,"mau lapor petugas tidak ramah",keluhan,unknown,keluhan,0.2
+N+F,"pengaduan pelayanan",keluhan,unknown,info_umum,0.2
+N+F,"ada saran untuk dukcapil",keluhan,unknown,lokasi,0.3
+N+F,"harga cabai hari ini berapa",unknown,unknown,biaya,0.5
+N+F,"jadwal bus ke surabaya",unknown,unknown,unknown,0
+N+F,"cuaca besok gimana",unknown,unknown,unknown,0
+N+F,"cara daftar cpns",unknown,unknown,kk_info,0.2
+N+F,dsfsdf,unknown,unknown,unknown,0
+N+F,"pinjam uang dong",unknown,unknown,unknown,0
+N+F,"resep nasi goreng",unknown,unknown,unknown,0
+N+F,"skor bola semalam",unknown,unknown,unknown,0
+S+F,halo,greeting,greeting,greeting,1
+S+F,"hai min",greeting,unknown,greeting,0.2
+S+F,"selamat pagi kak",greeting,greeting,greeting,1
+S+F,"Selamat siang admin dukcapil",greeting,greeting,greeting,1
+S+F,"sore min",greeting,unknown,greeting,0.5
+S+F,"assalamualaikum wr wb",greeting,greeting,greeting,0.8
+S+F,"selamat malam",greeting,greeting,greeting,1
+S+F,"terima kasih banyak ya",thanks,thanks,thanks,1
+S+F,"makasih min infonya",thanks,unknown,thanks,0.2
+S+F,"oke thx kak",thanks,unknown,thanks,0.2
+S+F,"terimakasih atas bantuannya",thanks,unknown,bantuan,0.5
+S+F,"sampai jumpa",goodbye,goodbye,goodbye,1
+S+F,"oke bye",goodbye,unknown,goodbye,0.2
+S+F,"dadah min sampai ketemu lagi",goodbye,unknown,goodbye,0.5
+S+F,"siapa kamu",bot_identity,bot_identity,bot_identity,1
+S+F,"ini bot atau orang beneran?",bot_identity,unknown,bot_identity,0.2
+S+F,"kamu siapa sih",bot_identity,bot_identity,bot_identity,1
+S+F,"saya butuh bantuan",bantuan,bantuan,bantuan,0.8
+S+F,"tolong bantu saya min",bantuan,unknown,bantuan,0.5
+S+F,"bisa bantu saya ga?",bantuan,unknown,bantuan,0.5
+S+F,"cara buat ktp",ktp_info,ktp_info,ktp_info,1
+S+F,"syarat bikin ktp apa aja",ktp_info,ktp_elektronik,ktp_elektronik,0.8
+S+F,"Kak mau tanya syarat bikin KTP baru apa saja ya?",ktp_info,info_umum,info_umum,0.8
+S+F,"gimana cara bikin ktp",ktp_info,ktp_info,ktp_info,0.8
+S+F,"prosedur pembuatan ktp bagaimana?",ktp_info,ktp_info,ktp_info,0.8
+S+F,"mau buat e-ktp harus bawa apa",ktp_info,ktp_elektronik,ktp_elektronik,1
+S+F,"ktp saya hilang gimana",ktp_hilang,ktp_hilang,ktp_hilang,1
+S+F,"ktp hilang ngurusnya gimana",ktp_hilang,ktp_hilang,ktp_hilang,1
+S+F,"Selamat pagi min ktp anak saya hilang kemarin di pasar cara ngurusnya gimana ya?",ktp_hilang,ktp_hilang,ktp_hilang,1
+S+F,"kehilangan ktp harus lapor polisi dulu?",ktp_hilang,ktp_hilang,ktp_hilang,1
+S+F,"ktp ilang min",ktp_hilang,ktp_hilang,ktp_hilang,0.7
+S+F,"dompet saya dicopet ktp ikut hilang",ktp_hilang,ktp_hilang,ktp_hilang,1
+S+F,"ktp saya rusak bisa diganti?",ktp_rusak,ktp_rusak,ktp_rusak,1
+S+F,"ktp patah gimana gantinya",ktp_rusak,unknown,ktp_info,0.4
+S+F,"e-ktp sobek bisa cetak ulang ga",ktp_rusak,ktp_elektronik,ktp_elektronik,0.8
+S+F,"ktp rusak kena air",ktp_rusak,ktp_rusak,ktp_rusak,1
+S+F,"anak saya baru 17 tahun mau bikin ktp pertama kali",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,1
+S+F,"buat ktp pertama syaratnya apa",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.8
+S+F,"umur 17 tahun sudah bisa rekam ktp?",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.6
+S+F,"pemula ktp perekaman pertama dimana",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.8
+S+F,"saya pindah rumah ktp harus diganti?",ktp_pindah,ktp_pindah,ktp_pindah,0.8
+S+F,"ganti alamat ktp caranya",ktp_pindah,ktp_pindah,ktp_pindah,0.8
+S+F,"ktp pindah alamat ke ponorogo",ktp_pindah,ktp_pindah,ktp_pindah,1
+S+F,"pindah domisili dari madiun ke ponorogo urus ktpnya gimana",ktp_pindah,unknown,ktp_pindah,0.2
+S+F,"mau ubah data ktp status sudah menikah",ktp_update_data,ktp_update_data,ktp_update_data,0.8
+S+F,"update data ktp pekerjaan",ktp_update_data,ktp_update_data,ktp_update_data,1
+S+F,"salah nama di ktp gimana benerinnya",ktp_update_data,unknown,ktp_info,0.4
+S+F,"perbarui data e-ktp",ktp_update_data,ktp_update_data,ktp_update_data,0.8
+S+F,"masa berlaku ktp sampai kapan",ktp_masa_berlaku,ktp_masa_berlaku,ktp_masa_berlaku,1
+S+F,"ktp saya expired apa harus perpanjang?",ktp_masa_berlaku,ktp_elektronik,ktp_elektronik,0.8
+S+F,"e-ktp berlaku seumur hidup kah",ktp_masa_berlaku,ktp_masa_berlaku,ktp_masa_berlaku,0.8
+S+F,"apa itu e-ktp",ktp_elektronik,ktp_elektronik,ktp_elektronik,1
+S+F,"bedanya ktp elektronik sama ktp biasa apa",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.8
+S+F,"ktp elektronik itu apa sih",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.8
+S+F,"cara buat kartu keluarga",kk_info,kk_info,kk_info,1
+S+F,"bikin kk baru syaratnya apa",kk_info,unknown,persyaratan_umum,0.5
+S+F,"gimana cara urus kartu keluarga",kk_info,kk_info,kk_info,0.85
+S+F,"mau buat kk setelah menikah",kk_info,kk_info,kk_info,0.55
+S+F,"prosedur pembuatan kk",kk_info,kk_info,kk_info,0.55
+S+F,"tambah anggota keluarga di kk",kk_tambah_anggota,kk_tambah_anggota,kk_tambah_anggota,1
+S+F,"anak baru lahir mau dimasukkan ke kk",kk_tambah_anggota,unknown,akta_bayi_baru_lahir,0.3
+S+F,"cara tambah nama di kartu keluarga",kk_tambah_anggota,kk_info,kk_info,0.85
+S+F,"masukkan istri ke kk saya",kk_tambah_anggota,unknown,kk_hilang,0.3
+S+F,"bapak saya meninggal namanya dihapus dari kk gimana",kk_kurang_anggota,unknown,kk_hilang,0.3
+S+F,"kurangi anggota kk",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,1
+S+F,"hapus anggota keluarga yang sudah pindah",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,0.6
+S+F,"kk hilang",kk_hilang,kk_hilang,kk_hilang,1
+S+F,"kartu keluarga saya hilang waktu banjir",kk_hilang,kk_hilang,kk_hilang,0.7
+S+F,"kk ilang ngurusnya gmn",kk_hilang,kk_hilang,kk_hilang,0.7
+S+F,"kehilangan kartu keluarga apa syaratnya",kk_hilang,kk_hilang,kk_hilang,0.7
+S+F,"kk saya rusak",kk_rusak,kk_rusak,kk_rusak,1
+S+F,"kartu keluarga sobek bisa dicetak ulang?",kk_rusak,kk_info,kk_info,0.7
+S+F,"kk robek dan basah",kk_rusak,unknown,kk_hilang,0.3
+S+F,"saya mau pisah kk dari orang tua",kk_pisah,kk_pisah,kk_pisah,1
+S+F,"pisah kk setelah menikah",kk_pisah,kk_pisah,kk_pisah,1
+S+F,"mau bikin kk sendiri terpisah",kk_pisah,kk_pisah,kk_pisah,1
+S+F,"cara buat akta kelahiran",akta_kelahiran,akta_kelahiran,akta_kelahiran,1
+S+F,"bikin akte lahir syaratnya apa aja",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.55
+S+F,"syarat akta kelahiran anak",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.7
+S+F,"urus akta kelahiran di mana",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.7
+S+F,"prosedur pembuatan akta lahir",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.85
+S+F,"akta terlambat",akta_terlambat,akta_terlambat,akta_terlambat,1
+S+F,"akta kelahiran anak terlambat 2 tahun bisa?",akta_terlambat,akta_terlambat,akta_terlambat,1
+S+F,"telat bikin akta lahir gimana",akta_terlambat,akta_kelahiran,akta_kelahiran,0.7
+S+F,"anak saya sudah 5 tahun belum punya akta",akta_terlambat,unknown,akta_nikah,0.3
+S+F,"akta kelahiran hilang",akta_hilang,akta_hilang,akta_hilang,1
+S+F,"akte lahir saya ilang mau cetak lagi",akta_hilang,akta_kelahiran,akta_kelahiran,0.55
+S+F,"kehilangan akta kelahiran gimana",akta_hilang,akta_hilang,akta_hilang,1
+S+F,"akta bayi baru lahir",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,1
+S+F,"bayi saya baru lahir kemarin urus aktanya gimana",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,1
+S+F,"bayi lahir di rumah sakit akta langsung jadi?",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,0.85
+S+F,"cara buat akta kematian",akta_kematian,akta_kematian,akta_kematian,1
+S+F,"nenek meninggal mau urus akta kematian",akta_kematian,akta_kematian,akta_kematian,0.7
+S+F,"syarat surat kematian apa saja",akta_kematian,info_umum,info_umum,0.8
+S+F,"akte meninggal ngurusnya dimana",akta_kematian,unknown,akta_kematian,0.4
+S+F,"akta perkawinan",akta_nikah,akta_nikah,akta_nikah,1
+S+F,"cara buat akta nikah",akta_nikah,akta_kelahiran,akta_kelahiran,0.85
+S+F,"menikah non muslim catat akta perkawinan dimana",akta_nikah,akta_nikah,akta_nikah,1
+S+F,"akta perceraian",akta_cerai,akta_cerai,akta_cerai,1
+S+F,"urus akta cerai syaratnya",akta_cerai,akta_cerai,akta_cerai,1
+S+F,"sudah bercerai bagaimana mencatatkannya",akta_cerai,unknown,akta_cerai,0.5
+S+F,"jam buka",jam_operasional,jam_operasional,jam_operasional,1
+S+F,"jam buka dukcapil hari sabtu",jam_operasional,jam_operasional,jam_operasional,1
+S+F,"dukcapil buka jam berapa ya",jam_operasional,jam_operasional,jam_operasional,1
+S+F,"jam kerja kantor dukcapil",jam_operasional,lokasi,lokasi,0.7
+S+F,"kapan buka min hari ini",jam_operasional,jam_operasional,jam_operasional,0.7
+S+F,"jam operasional pelayanan",jam_operasional,jam_operasional,jam_operasional,0.7
+S+F,"alamat dukcapil",lokasi,lokasi,lokasi,1
+S+F,"alamat dukcapil dimana",lokasi,lokasi,lokasi,0.8
+S+F,"kantor dukcapil ponorogo di mana ya",lokasi,lokasi,lokasi,0.7
+S+F,"lokasi kantornya dimana min",lokasi,unknown,lokasi,0.2
+S+F,"dukcapil ponorogo letaknya di jalan apa",lokasi,unknown,lokasi,0.3
+S+F,"nomor telepon",kontak,kontak,kontak,1
+S+F,"nomor telepon dukcapil berapa",kontak,kontak,kontak,0.8
+S+F,"bisa hubungi via email?",kontak,unknown,kontak,0.2
+S+F,"kontak admin yang bisa dihubungi",kontak,unknown,kontak,0.2
+S+F,"berapa biaya",biaya,biaya,biaya,1
+S+F,"berapa biaya bikin kk",biaya,biaya,biaya,0.8
+S+F,"buat ktp bayar ga?",biaya,ktp_info,ktp_info,0.8
+S+F,"apakah gratis urus akta",biaya,unknown,akta_nikah,0.3
+S+F,"ada tarifnya ga min",biaya,unknown,biaya,0.2
+S+F,"syarat umum",persyaratan_umum,persyaratan_umum,persyaratan_umum,1
+S+F,"persyaratan apa saja yang harus dibawa",persyaratan_umum,info_umum,info_umum,0.8
+S+F,"dokumen apa yang perlu disiapkan",persyaratan_umum,unknown,persyaratan_umum,0.4
+S+F,"cek status",cek_status,cek_status,cek_status,1
+S+F,"ktp saya sudah jadi belum",cek_status,unknown,cek_status,0.4
+S+F,"cek status permohonan kk",cek_status,cek_status,cek_status,1
+S+F,"kapan jadi akta saya",cek_status,unknown,cek_status,0.4
+S+F,"tracking pengajuan saya",cek_status,unknown,cek_status,0.2
+S+F,"layanan online",layanan_online,layanan_online,layanan_online,1
+S+F,"bisa urus secara online ga",layanan_online,unknown,layanan_online,0.5
+S+F,"ada aplikasi daring untuk dukcapil?",layanan_online,unknown,lokasi,0.3
+S+F,"booking antrian lewat website",layanan_online,unknown,layanan_online,0.2
+S+F,"apa saja layanan",info_umum,info_umum,info_umum,1
+S+F,"layanan apa saja yang ada di dukcapil",info_umum,info_umum,info_umum,1
+S+F,"jenis pelayanan dukcapil apa aja",info_umum,info_umum,info_umum,0.8
+S+F,"berapa lama",waktu_proses,waktu_proses,waktu_proses,1
+S+F,"berapa lama proses buat ktp",waktu_proses,waktu_proses,waktu_proses,1
+S+F,"estimasi waktu jadi kk berapa hari",waktu_proses,waktu_proses,waktu_proses,0.7
+S+F,"lama proses akta kelahiran",waktu_proses,akta_kelahiran,akta_kelahiran,0.7
+S+F,komplain,keluhan,keluhan,keluhan,1
+S+F,"saya mau komplain pelayanannya lambat",keluhan,keluhan,keluhan,0.8
+S+F,"mau lapor petugas tidak ramah",keluhan,unknown,keluhan,0.2
+S+F,"pengaduan pelayanan",keluhan,unknown,info_umum,0.4
+S+F,"ada saran untuk dukcapil",keluhan,unknown,lokasi,0.3
+S+F,"harga cabai hari ini berapa",unknown,unknown,biaya,0.5
+S+F,"jadwal bus ke surabaya",unknown,unknown,unknown,0
+S+F,"cuaca besok gimana",unknown,unknown,unknown,0
+S+F,"cara daftar cpns",unknown,unknown,ktp_info,0.2
+S+F,dsfsdf,unknown,unknown,unknown,0
+S+F,"pinjam uang dong",unknown,unknown,unknown,0
+S+F,"resep nasi goreng",unknown,unknown,unknown,0
+S+F,"skor bola semalam",unknown,unknown,greeting,0.5
+N+S+F,halo,greeting,greeting,greeting,1
+N+S+F,"hai min",greeting,unknown,greeting,0.2
+N+S+F,"selamat pagi kak",greeting,greeting,greeting,1
+N+S+F,"Selamat siang admin dukcapil",greeting,greeting,greeting,1
+N+S+F,"sore min",greeting,unknown,greeting,0.5
+N+S+F,"assalamualaikum wr wb",greeting,greeting,greeting,0.8
+N+S+F,"selamat malam",greeting,greeting,greeting,1
+N+S+F,"terima kasih banyak ya",thanks,thanks,thanks,1
+N+S+F,"makasih min infonya",thanks,thanks,thanks,1
+N+S+F,"oke thx kak",thanks,thanks,thanks,1
+N+S+F,"terimakasih atas bantuannya",thanks,thanks,thanks,1
+N+S+F,"sampai jumpa",goodbye,goodbye,goodbye,1
+N+S+F,"oke bye",goodbye,unknown,goodbye,0.2
+N+S+F,"dadah min sampai ketemu lagi",goodbye,unknown,goodbye,0.5
+N+S+F,"siapa kamu",bot_identity,bot_identity,bot_identity,1
+N+S+F,"ini bot atau orang beneran?",bot_identity,unknown,bot_identity,0.2
+N+S+F,"kamu siapa sih",bot_identity,bot_identity,bot_identity,1
+N+S+F,"saya butuh bantuan",bantuan,bantuan,bantuan,0.8
+N+S+F,"tolong bantu saya min",bantuan,unknown,bantuan,0.5
+N+S+F,"bisa bantu saya ga?",bantuan,unknown,bantuan,0.5
+N+S+F,"cara buat ktp",ktp_info,ktp_info,ktp_info,1
+N+S+F,"syarat bikin ktp apa aja",ktp_info,ktp_info,ktp_info,0.8
+N+S+F,"Kak mau tanya syarat bikin KTP baru apa saja ya?",ktp_info,ktp_info,ktp_info,0.8
+N+S+F,"gimana cara bikin ktp",ktp_info,ktp_info,ktp_info,1
+N+S+F,"prosedur pembuatan ktp bagaimana?",ktp_info,ktp_info,ktp_info,0.8
+N+S+F,"mau buat e-ktp harus bawa apa",ktp_info,ktp_elektronik,ktp_elektronik,0.8
+N+S+F,"ktp saya hilang gimana",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+S+F,"ktp hilang ngurusnya gimana",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+S+F,"Selamat pagi min ktp anak saya hilang kemarin di pasar cara ngurusnya gimana ya?",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+S+F,"kehilangan ktp harus lapor polisi dulu?",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+S+F,"ktp ilang min",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+S+F,"dompet saya dicopet ktp ikut hilang",ktp_hilang,ktp_hilang,ktp_hilang,1
+N+S+F,"ktp saya rusak bisa diganti?",ktp_rusak,ktp_rusak,ktp_rusak,1
+N+S+F,"ktp patah gimana gantinya",ktp_rusak,unknown,ktp_info,0.4
+N+S+F,"e-ktp sobek bisa cetak ulang ga",ktp_rusak,unknown,ktp_elektronik,0.5
+N+S+F,"ktp rusak kena air",ktp_rusak,ktp_rusak,ktp_rusak,1
+N+S+F,"anak saya baru 17 tahun mau bikin ktp pertama kali",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,1
+N+S+F,"buat ktp pertama syaratnya apa",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.8
+N+S+F,"umur 17 tahun sudah bisa rekam ktp?",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.6
+N+S+F,"pemula ktp perekaman pertama dimana",ktp_pertama_kali,ktp_pertama_kali,ktp_pertama_kali,0.8
+N+S+F,"saya pindah rumah ktp harus diganti?",ktp_pindah,ktp_pindah,ktp_pindah,0.8
+N+S+F,"ganti alamat ktp caranya",ktp_pindah,ktp_pindah,ktp_pindah,0.8
+N+S+F,"ktp pindah alamat ke ponorogo",ktp_pindah,ktp_pindah,ktp_pindah,1
+N+S+F,"pindah domisili dari madiun ke ponorogo urus ktpnya gimana",ktp_pindah,unknown,ktp_pindah,0.2
+N+S+F,"mau ubah data ktp status sudah menikah",ktp_update_data,ktp_update_data,ktp_update_data,0.8
+N+S+F,"update data ktp pekerjaan",ktp_update_data,ktp_update_data,ktp_update_data,1
+N+S+F,"salah nama di ktp gimana benerinnya",ktp_update_data,unknown,ktp_info,0.4
+N+S+F,"perbarui data e-ktp",ktp_update_data,unknown,ktp_elektronik,0.5
+N+S+F,"masa berlaku ktp sampai kapan",ktp_masa_berlaku,ktp_masa_berlaku,ktp_masa_berlaku,1
+N+S+F,"ktp saya expired apa harus perpanjang?",ktp_masa_berlaku,ktp_elektronik,ktp_elektronik,0.7
+N+S+F,"e-ktp berlaku seumur hidup kah",ktp_masa_berlaku,unknown,ktp_elektronik,0.5
+N+S+F,"apa itu e-ktp",ktp_elektronik,ktp_elektronik,ktp_elektronik,1
+N+S+F,"bedanya ktp elektronik sama ktp biasa apa",ktp_elektronik,ktp_elektronik,ktp_elektronik,1
+N+S+F,"ktp elektronik itu apa sih",ktp_elektronik,ktp_elektronik,ktp_elektronik,0.8
+N+S+F,"cara buat kartu keluarga",kk_info,kk_info,kk_info,1
+N+S+F,"bikin kk baru syaratnya apa",kk_info,kk_info,kk_info,0.8
+N+S+F,"gimana cara urus kartu keluarga",kk_info,kk_info,kk_info,0.6
+N+S+F,"mau buat kk setelah menikah",kk_info,kk_info,kk_info,0.8
+N+S+F,"prosedur pembuatan kk",kk_info,kk_info,kk_info,0.8
+N+S+F,"tambah anggota keluarga di kk",kk_tambah_anggota,kk_tambah_anggota,kk_tambah_anggota,1
+N+S+F,"anak baru lahir mau dimasukkan ke kk",kk_tambah_anggota,unknown,kk_info,0.4
+N+S+F,"cara tambah nama di kartu keluarga",kk_tambah_anggota,kk_tambah_anggota,kk_tambah_anggota,0.6
+N+S+F,"masukkan istri ke kk saya",kk_tambah_anggota,unknown,kk_info,0.4
+N+S+F,"bapak saya meninggal namanya dihapus dari kk gimana",kk_kurang_anggota,unknown,kk_info,0.4
+N+S+F,"kurangi anggota kk",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,1
+N+S+F,"hapus anggota keluarga yang sudah pindah",kk_kurang_anggota,kk_kurang_anggota,kk_kurang_anggota,0.6
+N+S+F,"kk hilang",kk_hilang,kk_hilang,kk_hilang,1
+N+S+F,"kartu keluarga saya hilang waktu banjir",kk_hilang,kk_hilang,kk_hilang,1
+N+S+F,"kk ilang ngurusnya gmn",kk_hilang,kk_hilang,kk_hilang,1
+N+S+F,"kehilangan kartu keluarga apa syaratnya",kk_hilang,kk_hilang,kk_hilang,1
+N+S+F,"kk saya rusak",kk_rusak,kk_rusak,kk_rusak,1
+N+S+F,"kartu keluarga sobek bisa dicetak ulang?",kk_rusak,kk_rusak,kk_rusak,0.7
+N+S+F,"kk robek dan basah",kk_rusak,unknown,kk_info,0.4
+N+S+F,"saya mau pisah kk dari orang tua",kk_pisah,kk_pisah,kk_pisah,1
+N+S+F,"pisah kk setelah menikah",kk_pisah,kk_pisah,kk_pisah,1
+N+S+F,"mau bikin kk sendiri terpisah",kk_pisah,kk_pisah,kk_pisah,1
+N+S+F,"cara buat akta kelahiran",akta_kelahiran,akta_kelahiran,akta_kelahiran,1
+N+S+F,"bikin akte lahir syaratnya apa aja",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.85
+N+S+F,"syarat akta kelahiran anak",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.7
+N+S+F,"urus akta kelahiran di mana",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.7
+N+S+F,"prosedur pembuatan akta lahir",akta_kelahiran,akta_kelahiran,akta_kelahiran,0.85
+N+S+F,"akta terlambat",akta_terlambat,akta_terlambat,akta_terlambat,1
+N+S+F,"akta kelahiran anak terlambat 2 tahun bisa?",akta_terlambat,akta_terlambat,akta_terlambat,1
+N+S+F,"telat bikin akta lahir gimana",akta_terlambat,akta_kelahiran,akta_kelahiran,0.85
+N+S+F,"anak saya sudah 5 tahun belum punya akta",akta_terlambat,unknown,akta_nikah,0.3
+N+S+F,"akta kelahiran hilang",akta_hilang,akta_hilang,akta_hilang,1
+N+S+F,"akte lahir saya ilang mau cetak lagi",akta_hilang,akta_hilang,akta_hilang,1
+N+S+F,"kehilangan akta kelahiran gimana",akta_hilang,akta_hilang,akta_hilang,1
+N+S+F,"akta bayi baru lahir",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,1
+N+S+F,"bayi saya baru lahir kemarin urus aktanya gimana",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,1
+N+S+F,"bayi lahir di rumah sakit akta langsung jadi?",akta_bayi_baru_lahir,akta_bayi_baru_lahir,akta_bayi_baru_lahir,0.85
+N+S+F,"cara buat akta kematian",akta_kematian,akta_kematian,akta_kematian,1
+N+S+F,"nenek meninggal mau urus akta kematian",akta_kematian,akta_kematian,akta_kematian,0.7
+N+S+F,"syarat surat kematian apa saja",akta_kematian,info_umum,info_umum,0.8
+N+S+F,"akte meninggal ngurusnya dimana",akta_kematian,akta_kematian,akta_kematian,0.55
+N+S+F,"akta perkawinan",akta_nikah,akta_nikah,akta_nikah,1
+N+S+F,"cara buat akta nikah",akta_nikah,akta_kelahiran,akta_kelahiran,0.85
+N+S+F,"menikah non muslim catat akta perkawinan dimana",akta_nikah,akta_nikah,akta_nikah,1
+N+S+F,"akta perceraian",akta_cerai,akta_cerai,akta_cerai,1
+N+S+F,"urus akta cerai syaratnya",akta_cerai,akta_cerai,akta_cerai,1
+N+S+F,"sudah bercerai bagaimana mencatatkannya",akta_cerai,unknown,akta_cerai,0.5
+N+S+F,"jam buka",jam_operasional,jam_operasional,jam_operasional,1
+N+S+F,"jam buka dukcapil hari sabtu",jam_operasional,jam_operasional,jam_operasional,1
+N+S+F,"dukcapil buka jam berapa ya",jam_operasional,jam_operasional,jam_operasional,1
+N+S+F,"jam kerja kantor dukcapil",jam_operasional,lokasi,lokasi,0.7
+N+S+F,"kapan buka min hari ini",jam_operasional,jam_operasional,jam_operasional,0.7
+N+S+F,"jam operasional pelayanan",jam_operasional,jam_operasional,jam_operasional,0.7
+N+S+F,"alamat dukcapil",lokasi,lokasi,lokasi,1
+N+S+F,"alamat dukcapil dimana",lokasi,lokasi,lokasi,0.8
+N+S+F,"kantor dukcapil ponorogo di mana ya",lokasi,lokasi,lokasi,0.7
+N+S+F,"lokasi kantornya dimana min",lokasi,unknown,lokasi,0.2
+N+S+F,"dukcapil ponorogo letaknya di jalan apa",lokasi,unknown,ktp_elektronik,0.3
+N+S+F,"nomor telepon",kontak,kontak,kontak,1
+N+S+F,"nomor telepon dukcapil berapa",kontak,kontak,kontak,0.8
+N+S+F,"bisa hubungi via email?",kontak,unknown,kontak,0.2
+N+S+F,"kontak admin yang bisa dihubungi",kontak,unknown,kontak,0.2
+N+S+F,"berapa biaya",biaya,biaya,biaya,1
+N+S+F,"berapa biaya bikin kk",biaya,kk_info,kk_info,0.8
+N+S+F,"buat ktp bayar ga?",biaya,ktp_info,ktp_info,0.8
+N+S+F,"apakah gratis urus akta",biaya,unknown,akta_nikah,0.3
+N+S+F,"ada tarifnya ga min",biaya,unknown,biaya,0.2
+N+S+F,"syarat umum",persyaratan_umum,persyaratan_umum,persyaratan_umum,1
+N+S+F,"persyaratan apa saja yang harus dibawa",persyaratan_umum,info_umum,info_umum,0.8
+N+S+F,"dokumen apa yang perlu disiapkan",persyaratan_umum,unknown,persyaratan_umum,0.4
+N+S+F,"cek status",cek_status,cek_status,cek_status,1
+N+S+F,"ktp saya sudah jadi belum",cek_status,unknown,cek_status,0.4
+N+S+F,"cek status permohonan kk",cek_status,cek_status,cek_status,1
+N+S+F,"kapan jadi akta saya",cek_status,unknown,cek_status,0.4
+N+S+F,"tracking pengajuan saya",cek_status,unknown,cek_status,0.2
+N+S+F,"layanan online",layanan_online,layanan_online,layanan_online,1
+N+S+F,"bisa urus secara online ga",layanan_online,unknown,layanan_online,0.5
+N+S+F,"ada aplikasi daring untuk dukcapil?",layanan_online,unknown,lokasi,0.3
+N+S+F,"booking antrian lewat website",layanan_online,unknown,layanan_online,0.2
+N+S+F,"apa saja layanan",info_umum,info_umum,info_umum,1
+N+S+F,"layanan apa saja yang ada di dukcapil",info_umum,info_umum,info_umum,1
+N+S+F,"jenis pelayanan dukcapil apa aja",info_umum,info_umum,info_umum,1
+N+S+F,"berapa lama",waktu_proses,waktu_proses,waktu_proses,1
+N+S+F,"berapa lama proses buat ktp",waktu_proses,waktu_proses,waktu_proses,1
+N+S+F,"estimasi waktu jadi kk berapa hari",waktu_proses,waktu_proses,waktu_proses,0.7
+N+S+F,"lama proses akta kelahiran",waktu_proses,akta_kelahiran,akta_kelahiran,0.7
+N+S+F,komplain,keluhan,keluhan,keluhan,1
+N+S+F,"saya mau komplain pelayanannya lambat",keluhan,keluhan,keluhan,0.8
+N+S+F,"mau lapor petugas tidak ramah",keluhan,unknown,keluhan,0.2
+N+S+F,"pengaduan pelayanan",keluhan,unknown,info_umum,0.4
+N+S+F,"ada saran untuk dukcapil",keluhan,unknown,lokasi,0.3
+N+S+F,"harga cabai hari ini berapa",unknown,unknown,biaya,0.5
+N+S+F,"jadwal bus ke surabaya",unknown,unknown,unknown,0
+N+S+F,"cuaca besok gimana",unknown,unknown,unknown,0
+N+S+F,"cara daftar cpns",unknown,unknown,kk_info,0.2
+N+S+F,dsfsdf,unknown,unknown,unknown,0
+N+S+F,"pinjam uang dong",unknown,unknown,unknown,0
+N+S+F,"resep nasi goreng",unknown,unknown,unknown,0
+N+S+F,"skor bola semalam",unknown,unknown,greeting,0.5

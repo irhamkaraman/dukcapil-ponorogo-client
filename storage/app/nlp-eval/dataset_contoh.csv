@@ -1,0 +1,154 @@
+text,intent
+halo,greeting
+hai min,greeting
+selamat pagi kak,greeting
+Selamat siang admin dukcapil,greeting
+sore min,greeting
+assalamualaikum wr wb,greeting
+selamat malam,greeting
+terima kasih banyak ya,thanks
+makasih min infonya,thanks
+oke thx kak,thanks
+terimakasih atas bantuannya,thanks
+sampai jumpa,goodbye
+oke bye,goodbye
+dadah min sampai ketemu lagi,goodbye
+siapa kamu,bot_identity
+ini bot atau orang beneran?,bot_identity
+kamu siapa sih,bot_identity
+saya butuh bantuan,bantuan
+tolong bantu saya min,bantuan
+bisa bantu saya ga?,bantuan
+cara buat ktp,ktp_info
+syarat bikin ktp apa aja,ktp_info
+Kak mau tanya syarat bikin KTP baru apa saja ya?,ktp_info
+gimana cara bikin ktp,ktp_info
+prosedur pembuatan ktp bagaimana?,ktp_info
+mau buat e-ktp harus bawa apa,ktp_info
+ktp saya hilang gimana,ktp_hilang
+ktp hilang ngurusnya gimana,ktp_hilang
+Selamat pagi min ktp anak saya hilang kemarin di pasar cara ngurusnya gimana ya?,ktp_hilang
+kehilangan ktp harus lapor polisi dulu?,ktp_hilang
+ktp ilang min,ktp_hilang
+dompet saya dicopet ktp ikut hilang,ktp_hilang
+ktp saya rusak bisa diganti?,ktp_rusak
+ktp patah gimana gantinya,ktp_rusak
+e-ktp sobek bisa cetak ulang ga,ktp_rusak
+ktp rusak kena air,ktp_rusak
+anak saya baru 17 tahun mau bikin ktp pertama kali,ktp_pertama_kali
+buat ktp pertama syaratnya apa,ktp_pertama_kali
+umur 17 tahun sudah bisa rekam ktp?,ktp_pertama_kali
+pemula ktp perekaman pertama dimana,ktp_pertama_kali
+saya pindah rumah ktp harus diganti?,ktp_pindah
+ganti alamat ktp caranya,ktp_pindah
+ktp pindah alamat ke ponorogo,ktp_pindah
+pindah domisili dari madiun ke ponorogo urus ktpnya gimana,ktp_pindah
+mau ubah data ktp status sudah menikah,ktp_update_data
+update data ktp pekerjaan,ktp_update_data
+salah nama di ktp gimana benerinnya,ktp_update_data
+perbarui data e-ktp,ktp_update_data
+masa berlaku ktp sampai kapan,ktp_masa_berlaku
+ktp saya expired apa harus perpanjang?,ktp_masa_berlaku
+e-ktp berlaku seumur hidup kah,ktp_masa_berlaku
+apa itu e-ktp,ktp_elektronik
+bedanya ktp elektronik sama ktp biasa apa,ktp_elektronik
+ktp elektronik itu apa sih,ktp_elektronik
+cara buat kartu keluarga,kk_info
+bikin kk baru syaratnya apa,kk_info
+gimana cara urus kartu keluarga,kk_info
+mau buat kk setelah menikah,kk_info
+prosedur pembuatan kk,kk_info
+tambah anggota keluarga di kk,kk_tambah_anggota
+anak baru lahir mau dimasukkan ke kk,kk_tambah_anggota
+cara tambah nama di kartu keluarga,kk_tambah_anggota
+masukkan istri ke kk saya,kk_tambah_anggota
+bapak saya meninggal namanya dihapus dari kk gimana,kk_kurang_anggota
+kurangi anggota kk,kk_kurang_anggota
+hapus anggota keluarga yang sudah pindah,kk_kurang_anggota
+kk hilang,kk_hilang
+kartu keluarga saya hilang waktu banjir,kk_hilang
+kk ilang ngurusnya gmn,kk_hilang
+kehilangan kartu keluarga apa syaratnya,kk_hilang
+kk saya rusak,kk_rusak
+kartu keluarga sobek bisa dicetak ulang?,kk_rusak
+kk robek dan basah,kk_rusak
+saya mau pisah kk dari orang tua,kk_pisah
+pisah kk setelah menikah,kk_pisah
+mau bikin kk sendiri terpisah,kk_pisah
+cara buat akta kelahiran,akta_kelahiran
+bikin akte lahir syaratnya apa aja,akta_kelahiran
+syarat akta kelahiran anak,akta_kelahiran
+urus akta kelahiran di mana,akta_kelahiran
+prosedur pembuatan akta lahir,akta_kelahiran
+akta terlambat,akta_terlambat
+akta kelahiran anak terlambat 2 tahun bisa?,akta_terlambat
+telat bikin akta lahir gimana,akta_terlambat
+anak saya sudah 5 tahun belum punya akta,akta_terlambat
+akta kelahiran hilang,akta_hilang
+akte lahir saya ilang mau cetak lagi,akta_hilang
+kehilangan akta kelahiran gimana,akta_hilang
+akta bayi baru lahir,akta_bayi_baru_lahir
+bayi saya baru lahir kemarin urus aktanya gimana,akta_bayi_baru_lahir
+bayi lahir di rumah sakit akta langsung jadi?,akta_bayi_baru_lahir
+cara buat akta kematian,akta_kematian
+nenek meninggal mau urus akta kematian,akta_kematian
+syarat surat kematian apa saja,akta_kematian
+akte meninggal ngurusnya dimana,akta_kematian
+akta perkawinan,akta_nikah
+cara buat akta nikah,akta_nikah
+menikah non muslim catat akta perkawinan dimana,akta_nikah
+akta perceraian,akta_cerai
+urus akta cerai syaratnya,akta_cerai
+sudah bercerai bagaimana mencatatkannya,akta_cerai
+jam buka,jam_operasional
+jam buka dukcapil hari sabtu,jam_operasional
+dukcapil buka jam berapa ya,jam_operasional
+jam kerja kantor dukcapil,jam_operasional
+kapan buka min hari ini,jam_operasional
+jam operasional pelayanan,jam_operasional
+alamat dukcapil,lokasi
+alamat dukcapil dimana,lokasi
+kantor dukcapil ponorogo di mana ya,lokasi
+lokasi kantornya dimana min,lokasi
+dukcapil ponorogo letaknya di jalan apa,lokasi
+nomor telepon,kontak
+nomor telepon dukcapil berapa,kontak
+bisa hubungi via email?,kontak
+kontak admin yang bisa dihubungi,kontak
+berapa biaya,biaya
+berapa biaya bikin kk,biaya
+buat ktp bayar ga?,biaya
+apakah gratis urus akta,biaya
+ada tarifnya ga min,biaya
+syarat umum,persyaratan_umum
+persyaratan apa saja yang harus dibawa,persyaratan_umum
+dokumen apa yang perlu disiapkan,persyaratan_umum
+cek status,cek_status
+ktp saya sudah jadi belum,cek_status
+cek status permohonan kk,cek_status
+kapan jadi akta saya,cek_status
+tracking pengajuan saya,cek_status
+layanan online,layanan_online
+bisa urus secara online ga,layanan_online
+ada aplikasi daring untuk dukcapil?,layanan_online
+booking antrian lewat website,layanan_online
+apa saja layanan,info_umum
+layanan apa saja yang ada di dukcapil,info_umum
+jenis pelayanan dukcapil apa aja,info_umum
+berapa lama,waktu_proses
+berapa lama proses buat ktp,waktu_proses
+estimasi waktu jadi kk berapa hari,waktu_proses
+lama proses akta kelahiran,waktu_proses
+komplain,keluhan
+saya mau komplain pelayanannya lambat,keluhan
+mau lapor petugas tidak ramah,keluhan
+pengaduan pelayanan,keluhan
+ada saran untuk dukcapil,keluhan
+harga cabai hari ini berapa,unknown
+jadwal bus ke surabaya,unknown
+cuaca besok gimana,unknown
+cara daftar cpns,unknown
+dsfsdf,unknown
+pinjam uang dong,unknown
+resep nasi goreng,unknown
+skor bola semalam,unknown
