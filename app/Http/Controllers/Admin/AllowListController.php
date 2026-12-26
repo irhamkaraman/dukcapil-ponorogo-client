@@ -4,9 +4,13 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\AuditLog;
+use App\Models\ConversationLog;
 use App\Models\WhatsAppAllowList;
+use App\Models\WhatsAppUser;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Log;
 use Illuminate\View\View;
 
 class AllowListController extends Controller
@@ -101,7 +105,93 @@ class AllowListController extends Controller
 
         AuditLog::log('allow_list.approved', $allowList, ['status' => $oldStatus], ['status' => 'allow']);
 
-        return back()->with('success', "Nomor {$allowList->phone_number} disetujui (Allow) dan sekarang dapat menerima balasan bot.");
+        $notifyResult = $this->sendApprovalNotification($allowList);
+
+        if ($notifyResult['success']) {
+            return back()->with('success', "Nomor {$allowList->phone_number} disetujui (Allow) dan notifikasi WhatsApp telah dikirim.");
+        }
+
+        return back()->with('success', "Nomor {$allowList->phone_number} disetujui (Allow), namun notifikasi WhatsApp gagal dikirim: {$notifyResult['error']}");
+    }
+
+    /**
+     * Send WhatsApp approval notification via n8n private sender webhook.
+     */
+    protected function sendApprovalNotification(WhatsAppAllowList $allowList): array
+    {
+        $webhookUrl = (string) config('services.n8n.whatsapp_sender_url', '');
+        if ($webhookUrl === '') {
+            return [
+                'success' => false,
+                'error' => 'URL webhook belum dikonfigurasi.',
+            ];
+        }
+
+        $greeting = $allowList->push_name
+            ? "Halo, *{$allowList->push_name}*! 👋"
+            : "Halo! 👋";
+
+        $message = "{$greeting}\n\n"
+            . "Anda telah *diizinkan* untuk mengobrol dengan *Chatbot Resmi DUKCAPIL Kabupaten Ponorogo*.\n\n"
+            . "Silakan kirimkan pertanyaan Anda atau ketik *menu* / *halo* untuk mulai menggunakan layanan informasi administrasi kependudukan kami.\n\n"
+            . "_Pesan ini dikirim secara otomatis oleh sistem DUKCAPIL Ponorogo._";
+
+        try {
+            $response = Http::timeout(10)
+                ->acceptJson()
+                ->post($webhookUrl, [
+                    'to' => $allowList->phone_number,
+                    'message' => $message,
+                ]);
+
+            if ($response->successful()) {
+                $whatsappUser = WhatsAppUser::firstOrCreate(
+                    ['phone_number' => $allowList->phone_number],
+                    [
+                        'name' => $allowList->push_name,
+                        'status' => 'active',
+                    ]
+                );
+
+                ConversationLog::create([
+                    'whatsapp_user_id' => $whatsappUser->id,
+                    'message_id' => uniqid('waha_allow_'),
+                    'direction' => 'outgoing',
+                    'message_content' => $message,
+                    'message_type' => 'text',
+                    'status' => 'sent',
+                    'intent' => 'allow_list_approved',
+                    'metadata' => [
+                        'source' => 'n8n_whatsapp_sender_private',
+                        'response' => $response->json(),
+                    ],
+                ]);
+
+                return ['success' => true];
+            }
+
+            $errorMessage = 'HTTP ' . $response->status();
+            Log::warning('Failed to send allow-list approval notification via n8n', [
+                'phone_number' => $allowList->phone_number,
+                'status' => $response->status(),
+                'body' => $response->body(),
+            ]);
+
+            return [
+                'success' => false,
+                'error' => $errorMessage,
+            ];
+        } catch (\Throwable $e) {
+            Log::warning('Exception sending allow-list approval notification via n8n', [
+                'phone_number' => $allowList->phone_number,
+                'error' => $e->getMessage(),
+            ]);
+
+            return [
+                'success' => false,
+                'error' => $e->getMessage(),
+            ];
+        }
     }
 
     public function block(WhatsAppAllowList $allowList): RedirectResponse

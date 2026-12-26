@@ -42,6 +42,7 @@ return [
 
     'n8n' => [
         'webhook_secret' => env('N8N_WEBHOOK_SECRET'),
+        'whatsapp_sender_url' => env('N8N_WHATSAPP_SENDER_URL', 'https://n8n.irhamkaraman.my.id/webhook/whatsapp-sender-private'),
     ],
 
     'waha' => [

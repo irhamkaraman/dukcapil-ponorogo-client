@@ -3,9 +3,13 @@
 use App\Models\AutoReplyConfig;
 use App\Models\User;
 use App\Models\WhatsAppAllowList;
+use Illuminate\Support\Facades\Http;
 
 beforeEach(function () {
-    config(['services.n8n.webhook_secret' => 'test-n8n-secret']);
+    config([
+        'services.n8n.webhook_secret' => 'test-n8n-secret',
+        'services.n8n.whatsapp_sender_url' => 'https://n8n.irhamkaraman.my.id/webhook/whatsapp-sender-private',
+    ]);
 });
 
 test('waha check-allow rejects requests without valid secret', function () {
@@ -61,9 +65,20 @@ test('admin can approve pending number and allowed sender receives bot reply', f
         'case_sensitive' => false,
     ]);
 
+    Http::fake([
+        'https://n8n.irhamkaraman.my.id/webhook/whatsapp-sender-private' => Http::response(['status' => 'success'], 200),
+    ]);
+
     $this->actingAs($admin)
         ->post(route('admin.allow-list.approve', $entry))
         ->assertRedirect();
+
+    Http::assertSent(function ($request) {
+        return $request->url() === 'https://n8n.irhamkaraman.my.id/webhook/whatsapp-sender-private'
+            && $request['to'] === '6281234567890'
+            && str_contains($request['message'], 'diizinkan')
+            && str_contains($request['message'], 'Chatbot Resmi DUKCAPIL Kabupaten Ponorogo');
+    });
 
     $entry->refresh();
     expect($entry->status)->toBe('allow');
