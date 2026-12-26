@@ -525,7 +525,8 @@ class WhatsAppService
             
             // If no auto-reply matched, send default "unknown" response
             if (!$matched && !empty($messageBody)) {
-                $defaultResponse = "Maaf, saya belum memahami pesan Anda. Silakan kirim pertanyaan dengan kata kunci yang jelas atau hubungi kantor DUKCAPIL Ponorogo untuk bantuan langsung.\n\n📞 Kontak: (0352) 461019";
+                // No exact auto-reply: answer through the NLP intent engine (fallback text included)
+                $defaultResponse = $this->nlpReply($messageBody);
                 
                 $sendResult = $this->sendMessage($phoneNumber, $defaultResponse, $bot);
                 
@@ -558,6 +559,28 @@ class WhatsAppService
                     'error' => $sendError->getMessage(),
                 ]);
             }
+        }
+    }
+
+    /**
+     * Answer a WhatsApp message with the NLP intent engine (ChatBotService).
+     * Resolved lazily because ChatBotService itself depends on WhatsAppService.
+     */
+    protected function nlpReply(string $messageBody): string
+    {
+        try {
+            $reply = app(\App\Services\ChatBotService::class)->replyFor($messageBody);
+            Log::info('WhatsApp NLP reply', [
+                'intent' => $reply['intent'],
+                'confidence' => $reply['confidence'],
+                'source' => $reply['source'],
+            ]);
+
+            return $reply['message'];
+        } catch (\Throwable $e) {
+            Log::error('WhatsApp NLP reply failed', ['error' => $e->getMessage()]);
+
+            return "Maaf, saya belum memahami pesan Anda. Silakan kirim pertanyaan dengan kata kunci yang jelas atau hubungi kantor DUKCAPIL Ponorogo untuk bantuan langsung.";
         }
     }
     
@@ -728,7 +751,8 @@ class WhatsAppService
             
             // If no auto-reply matched, send default "unknown" response
             if (!$matched) {
-                $defaultResponse = "Maaf, saya belum memahami pesan Anda. Silakan kirim pertanyaan dengan kata kunci yang jelas atau hubungi kantor DUKCAPIL Ponorogo untuk bantuan langsung.\n\n📞 Kontak: (0352) 461019";
+                // No exact auto-reply: answer through the NLP intent engine (fallback text included)
+                $defaultResponse = $this->nlpReply($messageBody);
                 
                 $this->sendMessage($message['from'], $defaultResponse, $bot);
                 

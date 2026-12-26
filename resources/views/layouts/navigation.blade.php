@@ -94,6 +94,9 @@
             <x-responsive-nav-link :href="route('admin.auto-replies.index')" :active="request()->routeIs('admin.auto-replies.*')" class="text-white">
                 {{ __('Auto-Reply') }}
             </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('admin.nlp-dictionary.index')" :active="request()->routeIs('admin.nlp-dictionary.*')" class="text-white">
+                {{ __('Kamus Kata') }}
+            </x-responsive-nav-link>
             <x-responsive-nav-link :href="route('admin.users.index')" :active="request()->routeIs('admin.users.*')" class="text-white">
                 {{ __('Users') }}
             </x-responsive-nav-link>

@@ -116,9 +116,10 @@ class ChatBotService
     }
 
     /**
-     * Generate a bot reply directly from plain text (AutoReply priority -> NLP fallback).
+     * Build the reply for one incoming message without storing or sending it:
+     * auto-reply first, then NLP intent detection, then the fallback response.
      */
-    public function generateReplyForText(string $userMessage): array
+    public function replyFor(string $userMessage): array
     {
         $autoReplyResult = $this->checkAutoReply($userMessage);
 
@@ -142,6 +143,14 @@ class ChatBotService
             'matched_pattern' => $intentResult['matched_pattern'] ?? null,
             'source' => $intentResult['engine'] ?? 'nlp',
         ];
+    }
+
+    /**
+     * Generate a bot reply directly from plain text (AutoReply priority -> NLP fallback).
+     */
+    public function generateReplyForText(string $userMessage): array
+    {
+        return $this->replyFor($userMessage);
     }
 
     /**
@@ -213,8 +222,13 @@ class ChatBotService
         // Optional enhanced engine (normalization + Sastrawi stemming + token scoring).
         // Enable with NlpConfig key "nlp_engine" = "enhanced"; the original engine stays the default.
         if ($this->getNlpConfig('nlp_engine', 'original') === 'enhanced') {
-            $result = (new \App\Services\Nlp\EnhancedIntentMatcher())->detect($message);
-            $threshold = (float) $this->getNlpConfig('nlp_enhanced_threshold', 0.5);
+            $result = (new \App\Services\Nlp\EnhancedIntentMatcher([
+                'matcher' => (string) $this->getNlpConfig('nlp_enhanced_matcher', 'bm25'),
+                'rules' => filter_var($this->getNlpConfig('nlp_enhanced_rules', true), FILTER_VALIDATE_BOOLEAN),
+            ]))->detect($message);
+            // Default 0.1 for BM25 with the rule layer (scores on the DUKCAPIL FAQ data: most correct
+            // answers lie between 0.1 and 0.3). Calibrate it on real messages via NlpConfig.
+            $threshold = (float) $this->getNlpConfig('nlp_enhanced_threshold', 0.1);
             $accepted = $result['intent'] !== 'unknown' && $result['confidence'] > $threshold;
 
             return [

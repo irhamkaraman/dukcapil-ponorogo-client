@@ -59,6 +59,10 @@
                                    class="group flex items-center px-2 py-2 text-sm font-medium rounded-md {{ request()->routeIs('admin.auto-replies.*') ? 'text-whatsapp-600' : 'text-gray-600 hover:text-gray-900' }}">
                                     Auto Replies
                                 </a>
+                                <a href="{{ route('admin.nlp-dictionary.index') }}"
+                                   class="group flex items-center px-2 py-2 text-sm font-medium rounded-md {{ request()->routeIs('admin.nlp-dictionary.*') ? 'text-whatsapp-600' : 'text-gray-600 hover:text-gray-900' }}">
+                                    Kamus Kata
+                                </a>
                             </div>
                         </div>
 

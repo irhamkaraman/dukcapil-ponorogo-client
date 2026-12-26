@@ -10,6 +10,7 @@ use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\DocumentValidationController;
 use App\Http\Controllers\Admin\MessageTestController;
 use App\Http\Controllers\Admin\NlpConfigController;
+use App\Http\Controllers\Admin\NlpDictionaryController;
 use App\Http\Controllers\Admin\NlpLogController;
 use App\Http\Controllers\Admin\ServiceRequestController;
 use App\Http\Controllers\Admin\UserManagementController;
@@ -109,6 +110,10 @@ Route::middleware(['auth', 'role:admin,officer,viewer'])->prefix('admin')->name(
         // Auto-reply configuration routes
         Route::resource('auto-replies', AutoReplyConfigController::class);
         Route::post('auto-replies/{autoReply}/toggle-active', [AutoReplyConfigController::class, 'toggleActive'])->name('auto-replies.toggle-active');
+
+        // Kamus Kata (NLP dictionary) routes
+        Route::resource('nlp-dictionary', NlpDictionaryController::class)->except(['show']);
+        Route::post('nlp-dictionary/{nlpDictionary}/toggle-active', [NlpDictionaryController::class, 'toggleActive'])->name('nlp-dictionary.toggle-active');
 
         // Chat configuration routes
         Route::resource('chat-config', ChatConfigController::class);

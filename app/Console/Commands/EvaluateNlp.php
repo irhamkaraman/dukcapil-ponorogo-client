@@ -21,6 +21,7 @@ class EvaluateNlp extends Command
         {file : CSV file with columns text,intent}
         {--variants=baseline,original_logic,N,S,F,N+S,N+F,S+F,N+S+F : Variants to run}
         {--threshold= : Acceptance threshold for the enhanced variants (default 0.5)}
+        {--kb= : Optional CSV (intent,pattern,keywords,response,priority) that replaces the knowledge base during this run only}
         {--out=storage/app/nlp-eval/results : Output folder}';
 
     protected $description = 'Evaluate chatbot intent recognition (accuracy, macro P/R/F1, confusion matrix, threshold sweep, latency)';
@@ -46,6 +47,37 @@ class EvaluateNlp extends Command
         $outDir = base_path($this->option('out'));
         @mkdir($outDir, 0775, true);
 
+        // Optional knowledge base for this run only: loaded inside a transaction that is always rolled back.
+        $kbTransaction = false;
+        if ($this->option('kb')) {
+            $kbRows = $this->readKb($this->option('kb'));
+            if ($kbRows === null) {
+                return self::FAILURE;
+            }
+            DB::beginTransaction();
+            $kbTransaction = true;
+            \App\Models\CsTrainingData::query()->delete();
+            foreach ($kbRows as $row) {
+                \App\Models\CsTrainingData::create($row);
+            }
+            \Illuminate\Support\Facades\Cache::forget('cs_training_data_active');
+            \Illuminate\Support\Facades\Cache::forget('nlp_training_data');
+            $this->info('Knowledge base for this run: '.count($kbRows).' patterns, '.count(array_unique(array_column($kbRows, 'intent'))).' intents');
+        }
+
+        try {
+            return $this->evaluate($chatBot, $rows, $outDir);
+        } finally {
+            if ($kbTransaction) {
+                DB::rollBack();
+                \Illuminate\Support\Facades\Cache::forget('cs_training_data_active');
+                \Illuminate\Support\Facades\Cache::forget('nlp_training_data');
+            }
+        }
+    }
+
+    protected function evaluate(ChatBotService $chatBot, array $rows, string $outDir): int
+    {
         $enhancedThreshold = (float) ($this->option('threshold') ?? 0.5);
         $baselineThreshold = (float) NlpConfig::getValue('nlp_confidence_threshold', config('nlp.confidence_threshold', 0.3));
 
@@ -57,9 +89,19 @@ class EvaluateNlp extends Command
             if ($variant === 'baseline') {
                 $raw = $this->runBaseline($chatBot, $rows);
                 $threshold = $baselineThreshold;
-            } elseif (isset(self::VARIANTS[$variant])) {
-                [$n, $s, $f] = self::VARIANTS[$variant];
-                $matcher = new EnhancedIntentMatcher(['normalize' => $n, 'stem' => $s, 'scoring' => $f]);
+            } elseif (isset(self::VARIANTS[$variant]) || str_contains($variant, ':')) {
+                // "<preprocessing>:<matcher>", e.g. "N+S:bm25"; preprocessing P (basic only), N, S, N+S; +R adds the rule layer (implies N).
+                if (str_contains($variant, ':')) {
+                    [$pre, $m] = explode(':', $variant, 2);
+                    $n = str_contains($pre, 'N');
+                    $s = str_contains($pre, 'S');
+                    $f = $m !== 'original';
+                    $opts = ['normalize' => $n || str_contains($pre, 'R'), 'stem' => $s, 'matcher' => $m, 'rules' => str_contains($pre, 'R'), 'dictionary' => false];
+                } else {
+                    [$n, $s, $f] = self::VARIANTS[$variant];
+                    $opts = ['normalize' => $n, 'stem' => $s, 'scoring' => $f, 'dictionary' => false];
+                }
+                $matcher = new EnhancedIntentMatcher($opts);
                 $raw = [];
                 foreach ($rows as $row) {
                     $t0 = hrtime(true);
@@ -195,6 +237,41 @@ class EvaluateNlp extends Command
             $out[] = array_merge([$g], array_values($matrix[$g]));
         }
         $this->writeCsv($path, array_merge(['gold \\ predicted'], $labels), $out);
+    }
+
+    /** Knowledge-base CSV: intent,pattern,keywords (JSON array or "|"-separated),response,priority. */
+    protected function readKb(string $file): ?array
+    {
+        $path = is_file($file) ? $file : base_path($file);
+        if (!is_file($path)) {
+            $this->error("Knowledge base file not found: {$file}");
+
+            return null;
+        }
+        $h = fopen($path, 'r');
+        $header = array_map(fn ($x) => strtolower(trim($x, " \t\n\r\0\x0B\xEF\xBB\xBF")), fgetcsv($h));
+        $rows = [];
+        while (($line = fgetcsv($h)) !== false) {
+            if (count($line) < count($header)) {
+                continue;
+            }
+            $r = array_combine($header, $line);
+            $keywords = json_decode($r['keywords'] ?? '', true);
+            if (!is_array($keywords)) {
+                $keywords = array_values(array_filter(array_map('trim', explode('|', $r['keywords'] ?? ''))));
+            }
+            $rows[] = [
+                'intent' => trim($r['intent']),
+                'pattern' => trim($r['pattern']),
+                'keywords' => $keywords,
+                'response' => $r['response'] ?? '',
+                'priority' => (int) ($r['priority'] ?? 10),
+                'is_active' => true,
+            ];
+        }
+        fclose($h);
+
+        return $rows;
     }
 
     protected function readCsv(string $file): ?array
