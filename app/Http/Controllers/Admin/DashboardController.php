@@ -9,6 +9,7 @@ use App\Models\ChatSession;
 use App\Models\ConversationLog;
 use App\Models\DocumentValidation;
 use App\Models\ServiceRequest;
+use App\Models\WhatsAppAllowList;
 use App\Models\WhatsAppUser;
 use Illuminate\View\View;
 
@@ -26,7 +27,16 @@ class DashboardController extends Controller
             'escalated_requests' => ServiceRequest::escalated()->count(),
             'total_bots' => BotInstance::count(),
             'connected_bots' => BotInstance::connected()->count(),
+            'allow_list_total' => WhatsAppAllowList::count(),
+            'allow_list_pending' => WhatsAppAllowList::pending()->count(),
+            'allow_list_allowed' => WhatsAppAllowList::allowed()->count(),
         ];
+
+        $recentAllowList = WhatsAppAllowList::orderByRaw("CASE status WHEN 'pending' THEN 0 WHEN 'allow' THEN 1 ELSE 2 END")
+            ->orderByDesc('last_message_at')
+            ->orderByDesc('updated_at')
+            ->take(8)
+            ->get();
 
         $recentRequests = ServiceRequest::with(['whatsappUser', 'assignedOfficer'])
             ->latest()
@@ -107,6 +117,7 @@ class DashboardController extends Controller
             'requestsByStatus',
             'requestsByType',
             'botInstances',
+            'recentAllowList',
             'recentNlpLogs',
             'recentChatLogs',
             'whatsappLinks',

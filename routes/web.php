@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Admin\AllowListController;
 use App\Http\Controllers\Admin\AutoReplyConfigController;
 use App\Http\Controllers\Admin\BotInstanceController;
 use App\Http\Controllers\Admin\ChatBotController;
@@ -84,8 +85,20 @@ Route::middleware(['auth', 'role:admin,officer,viewer'])->prefix('admin')->name(
         Route::resource('users', UserManagementController::class);
         Route::post('users/{user}/toggle-active', [UserManagementController::class, 'toggleActive'])->name('users.toggle-active');
 
-        // Bot management routes
-        Route::resource('bots', BotInstanceController::class);
+        // WhatsApp Allow List (replaces legacy multi-bot creation flow)
+        Route::prefix('allow-list')->name('allow-list.')->group(function () {
+            Route::get('/', [AllowListController::class, 'index'])->name('index');
+            Route::post('/', [AllowListController::class, 'store'])->name('store');
+            Route::post('/{allowList}/approve', [AllowListController::class, 'approve'])->name('approve');
+            Route::post('/{allowList}/block', [AllowListController::class, 'block'])->name('block');
+            Route::post('/{allowList}/pending', [AllowListController::class, 'setPending'])->name('pending');
+            Route::delete('/{allowList}', [AllowListController::class, 'destroy'])->name('destroy');
+        });
+
+        // Legacy Bot management routes redirected to Allow List
+        Route::get('bots', fn () => redirect()->route('admin.allow-list.index'))->name('bots.index');
+        Route::get('bots/create', fn () => redirect()->route('admin.allow-list.index'))->name('bots.create');
+        Route::resource('bots', BotInstanceController::class)->except(['index', 'create']);
         Route::post('bots/{bot}/disconnect', [BotInstanceController::class, 'disconnect'])->name('bots.disconnect');
         Route::post('bots/{bot}/logout', [BotInstanceController::class, 'logout'])->name('bots.logout');
         Route::post('bots/{bot}/reinitialize', [BotInstanceController::class, 'reinitialize'])->name('bots.reinitialize');

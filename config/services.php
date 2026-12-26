@@ -40,6 +40,14 @@ return [
         'token' => env('FONNTE_TOKEN'),
     ],
 
+    'n8n' => [
+        'webhook_secret' => env('N8N_WEBHOOK_SECRET'),
+    ],
+
+    'waha' => [
+        'bot_number' => env('WAHA_BOT_NUMBER', '6285776355381'),
+    ],
+
     // Legacy WhatsApp Business API (deprecated)
     'whatsapp' => [
         'api_url' => env('WHATSAPP_API_URL', 'https://graph.facebook.com/v18.0'),

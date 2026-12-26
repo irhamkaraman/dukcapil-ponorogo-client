@@ -88,8 +88,8 @@
             <x-responsive-nav-link :href="route('admin.nlp-logs.index')" :active="request()->routeIs('admin.nlp-logs.*')" class="text-white">
                 {{ __('NLP Logs') }}
             </x-responsive-nav-link>
-            <x-responsive-nav-link :href="route('admin.bots.index')" :active="request()->routeIs('admin.bots.*')" class="text-white">
-                {{ __('Bots') }}
+            <x-responsive-nav-link :href="route('admin.allow-list.index')" :active="request()->routeIs('admin.allow-list.*') || request()->routeIs('admin.bots.*')" class="text-white">
+                {{ __('Allow List WA') }}
             </x-responsive-nav-link>
             <x-responsive-nav-link :href="route('admin.auto-replies.index')" :active="request()->routeIs('admin.auto-replies.*')" class="text-white">
                 {{ __('Auto-Reply') }}

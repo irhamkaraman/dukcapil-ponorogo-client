@@ -87,12 +87,12 @@
                                 </svg>
                             </div>
                             <div class="ml-5">
-                                <p class="text-sm text-gray-500 font-medium">WhatsApp Devices</p>
-                                <p class="text-2xl font-bold text-gray-900">{{ $stats['connected_bots'] }}/{{ $stats['total_bots'] }}</p>
+                                <p class="text-sm text-gray-500 font-medium">Allow List WA</p>
+                                <p class="text-2xl font-bold text-gray-900">{{ $stats['allow_list_allowed'] }}/{{ $stats['allow_list_total'] }}</p>
                             </div>
                         </div>
                         <div class="mt-4">
-                            <span class="text-sm text-whatsapp-600 font-semibold">✓ {{ $stats['connected_bots'] }} Connected</span>
+                            <span class="text-sm text-amber-600 font-semibold">⏳ {{ $stats['allow_list_pending'] }} Pending Approval</span>
                         </div>
                     </div>
                 </div>
@@ -316,85 +316,72 @@
                 </div>
             </div> -->
 
-            <!-- Bot Instances Tracking -->
+            <!-- WhatsApp Allow List Tracking -->
             <div class="bg-white overflow-hidden shadow-lg sm:rounded-xl mb-6">
                 <div class="bg-gradient-to-r from-whatsapp-500 to-whatsapp-600 p-4">
                     <div class="flex justify-between items-center">
                         <h3 class="text-xl font-bold text-white flex items-center">
-                            <svg class="h-6 w-6 mr-2" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+                            <svg class="h-6 w-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                             </svg>
-                            WhatsApp Device Status
+                            WhatsApp Allow List (n8n + WAHA)
                         </h3>
-                        <a href="{{ route('admin.bots.index') }}" class="text-sm text-white hover:text-whatsapp-100 font-medium bg-whatsapp-700 px-4 py-2 rounded-lg">
-                            Manage Devices →
+                        <a href="{{ route('admin.allow-list.index') }}" class="text-sm text-white hover:text-whatsapp-100 font-medium bg-whatsapp-700 px-4 py-2 rounded-lg">
+                            Kelola Allow List →
                         </a>
                     </div>
                 </div>
                 <div class="p-6">
-                    @if($botInstances->count() > 0)
+                    @if($recentAllowList->count() > 0)
                         <div class="overflow-x-auto">
                             <table class="min-w-full divide-y divide-gray-200">
                                 <thead class="bg-whatsapp-50">
                                     <tr>
-                                        <th class="px-6 py-3 text-left text-xs font-bold text-whatsapp-700 uppercase tracking-wider">Device Name</th>
-                                        <th class="px-6 py-3 text-left text-xs font-bold text-whatsapp-700 uppercase tracking-wider">Phone Number</th>
+                                        <th class="px-6 py-3 text-left text-xs font-bold text-whatsapp-700 uppercase tracking-wider">Nomor WA</th>
+                                        <th class="px-6 py-3 text-left text-xs font-bold text-whatsapp-700 uppercase tracking-wider">Nama</th>
+                                        <th class="px-6 py-3 text-left text-xs font-bold text-whatsapp-700 uppercase tracking-wider">Pesan Terakhir</th>
                                         <th class="px-6 py-3 text-left text-xs font-bold text-whatsapp-700 uppercase tracking-wider">Status</th>
-                                        <th class="px-6 py-3 text-left text-xs font-bold text-whatsapp-700 uppercase tracking-wider">Last Connected</th>
-                                        <th class="px-6 py-3 text-left text-xs font-bold text-whatsapp-700 uppercase tracking-wider">Actions</th>
+                                        <th class="px-6 py-3 text-left text-xs font-bold text-whatsapp-700 uppercase tracking-wider">Aksi</th>
                                     </tr>
                                 </thead>
                                 <tbody class="bg-white divide-y divide-gray-200">
-                                    @foreach($botInstances as $bot)
+                                    @foreach($recentAllowList as $entry)
                                         <tr class="hover:bg-whatsapp-50 transition duration-150">
-                                            <td class="px-6 py-4 whitespace-nowrap">
-                                                <div class="flex items-center">
-                                                    <div class="flex-shrink-0 h-10 w-10">
-                                                        <div class="h-10 w-10 rounded-full bg-whatsapp-100 flex items-center justify-center">
-                                                            <svg class="h-6 w-6 text-whatsapp-600" fill="currentColor" viewBox="0 0 24 24">
-                                                                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-                                                            </svg>
-                                                        </div>
-                                                    </div>
-                                                    <div class="ml-4">
-                                                        <div class="text-sm font-bold text-gray-900">{{ $bot->name }}</div>
-                                                        <div class="text-sm text-gray-500 font-mono">{{ $bot->bot_id }}</div>
-                                                    </div>
-                                                </div>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm font-mono font-semibold text-gray-900">
+                                                {{ $entry->phone_number }}
                                             </td>
-                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900 font-mono">
-                                                {{ $bot->phone_number ?? '-' }}
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">
+                                                {{ $entry->push_name ?? '-' }}
+                                            </td>
+                                            <td class="px-6 py-4 text-sm text-gray-600 max-w-xs truncate">
+                                                {{ $entry->last_message_preview ?? '-' }}
                                             </td>
                                             <td class="px-6 py-4 whitespace-nowrap">
-                                                @php
-                                                    $statusColors = [
-                                                        'connected' => 'bg-whatsapp-100 text-whatsapp-800 border-whatsapp-500',
-                                                        'qr_generated' => 'bg-yellow-100 text-yellow-800 border-yellow-500',
-                                                        'initializing' => 'bg-blue-100 text-blue-800 border-blue-500',
-                                                        'disconnected' => 'bg-gray-100 text-gray-800 border-gray-500',
-                                                        'auth_failed' => 'bg-red-100 text-red-800 border-red-500',
-                                                        'not_initialized' => 'bg-gray-100 text-gray-800 border-gray-500',
-                                                    ];
-                                                    $color = $statusColors[$bot->status] ?? 'bg-gray-100 text-gray-800 border-gray-500';
-                                                @endphp
-                                                <span class="px-3 py-1 inline-flex text-xs font-bold rounded-full border-2 {{ $color }}">
-                                                    @if($bot->status === 'connected')
-                                                        <span class="flex items-center">
-                                                            <span class="h-2 w-2 rounded-full bg-whatsapp-500 mr-1 animate-pulse"></span>
-                                                            Connected
-                                                        </span>
-                                                    @else
-                                                        {{ ucwords(str_replace('_', ' ', $bot->status)) }}
-                                                    @endif
-                                                </span>
+                                                @if($entry->status === 'allow')
+                                                    <span class="px-3 py-1 inline-flex text-xs font-bold rounded-full bg-green-100 text-green-800 border border-green-300">Allow</span>
+                                                @elseif($entry->status === 'pending')
+                                                    <span class="px-3 py-1 inline-flex text-xs font-bold rounded-full bg-amber-100 text-amber-800 border border-amber-300">Pending</span>
+                                                @else
+                                                    <span class="px-3 py-1 inline-flex text-xs font-bold rounded-full bg-red-100 text-red-800 border border-red-300">Blocked</span>
+                                                @endif
                                             </td>
-                                            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
-                                                {{ $bot->last_connected_at ? $bot->last_connected_at->diffForHumans() : 'Never' }}
-                                            </td>
-                                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
-                                                <a href="{{ route('admin.bots.show', $bot) }}" class="text-whatsapp-600 hover:text-whatsapp-700 font-bold">
-                                                    View Details
-                                                </a>
+                                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium space-x-2">
+                                                @if($entry->status !== 'allow')
+                                                    <form method="POST" action="{{ route('admin.allow-list.approve', $entry) }}" class="inline">
+                                                        @csrf
+                                                        <button type="submit" class="bg-whatsapp-600 hover:bg-whatsapp-700 text-white px-3 py-1 rounded text-xs font-semibold">
+                                                            Allow
+                                                        </button>
+                                                    </form>
+                                                @endif
+                                                @if($entry->status !== 'blocked')
+                                                    <form method="POST" action="{{ route('admin.allow-list.block', $entry) }}" class="inline">
+                                                        @csrf
+                                                        <button type="submit" class="bg-red-600 hover:bg-red-700 text-white px-3 py-1 rounded text-xs font-semibold">
+                                                            Block
+                                                        </button>
+                                                    </form>
+                                                @endif
                                             </td>
                                         </tr>
                                     @endforeach
@@ -402,14 +389,11 @@
                             </table>
                         </div>
                     @else
-                        <div class="text-center py-12">
-                            <svg class="mx-auto h-16 w-16 text-gray-400 mb-4" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-                            </svg>
-                            <h3 class="text-lg font-bold text-gray-700 mb-2">No WhatsApp Devices</h3>
-                            <p class="text-gray-500 mb-4">Connect your first WhatsApp device to start managing messages.</p>
-                            <a href="{{ route('admin.bots.create') }}" class="inline-block bg-whatsapp-500 hover:bg-whatsapp-600 text-white font-bold py-3 px-6 rounded-lg shadow-lg transition duration-150">
-                                Add Your First Device
+                        <div class="text-center py-10">
+                            <h3 class="text-lg font-bold text-gray-700 mb-2">Belum Ada Nomor di Allow List</h3>
+                            <p class="text-gray-500 mb-4">Nomor baru yang mengirim pesan ke WAHA akan muncul otomatis dengan status Pending.</p>
+                            <a href="{{ route('admin.allow-list.index') }}" class="inline-block bg-whatsapp-500 hover:bg-whatsapp-600 text-white font-bold py-2.5 px-5 rounded-lg shadow transition">
+                                Buka Tabel Allow List
                             </a>
                         </div>
                     @endif

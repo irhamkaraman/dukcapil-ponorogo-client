@@ -116,6 +116,35 @@ class ChatBotService
     }
 
     /**
+     * Generate a bot reply directly from plain text (AutoReply priority -> NLP fallback).
+     */
+    public function generateReplyForText(string $userMessage): array
+    {
+        $autoReplyResult = $this->checkAutoReply($userMessage);
+
+        if ($autoReplyResult) {
+            return [
+                'message' => $autoReplyResult['response'],
+                'intent' => 'auto_reply',
+                'confidence' => 1.0,
+                'matched_pattern' => $autoReplyResult['trigger'],
+                'source' => 'auto_reply_config',
+            ];
+        }
+
+        $intentResult = $this->detectIntent($userMessage);
+        $response = $this->generateResponse($intentResult, $userMessage);
+
+        return [
+            'message' => $response['message'],
+            'intent' => $intentResult['intent'],
+            'confidence' => (float) ($intentResult['confidence'] ?? 0),
+            'matched_pattern' => $intentResult['matched_pattern'] ?? null,
+            'source' => $intentResult['engine'] ?? 'nlp',
+        ];
+    }
+
+    /**
      * Check if message matches any auto-reply configuration.
      * Returns the matched auto-reply or null if no match.
      */
