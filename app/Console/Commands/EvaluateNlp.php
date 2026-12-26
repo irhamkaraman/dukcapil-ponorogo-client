@@ -119,8 +119,10 @@ class EvaluateNlp extends Command
 
         DB::beginTransaction();
         try {
-            NlpConfig::where('key', 'nlp_confidence_threshold')->update(['value' => 0]);
-            NlpConfig::where('key', 'nlp_enable_detailed_logging')->update(['value' => false]);
+            // Use Eloquent model update so the JSON cast encodes values properly on MySQL 8+
+            NlpConfig::where('key', 'nlp_confidence_threshold')->get()->each->update(['value' => 0]);
+            NlpConfig::where('key', 'nlp_enable_detailed_logging')->get()->each->update(['value' => false]);
+            NlpConfig::where('key', 'nlp_engine')->get()->each->update(['value' => 'original']);
             foreach ($rows as $row) {
                 $t0 = hrtime(true);
                 $r = $detect->invoke($chatBot, $row['text']);
